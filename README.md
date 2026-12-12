@@ -1,5 +1,10 @@
 # Reanalysis of polystyrene nano- and microplastic exposure in rat astrocytes (RNA-seq)
 
+## Current scientific release
+
+[Download v1.4.0](https://github.com/Mortal-Esi/np-astrocyte-rnaseq/releases/tag/v1.4.0) or [browse its reproducibility materials](https://github.com/Mortal-Esi/np-astrocyte-rnaseq/tree/v1.4.0). The tagged tree contains the 32 Salmon quantifications, three-model astrocyte analysis, microglial comparison, figures, tables, supplements and scripts. The remainder of this page documents the earlier baseline.
+
+
 **Cite the current archive (v1.3.1):** Eslami MJ. Complement gene expression in rat astrocyte cultures exposed to 50 or 500 nm polystyrene particles at equal nominal mass concentrations. Zenodo (2026). [DOI: 10.5281/zenodo.24390580](https://doi.org/10.5281/zenodo.24390580).
 
 **Analysis archived in v1.3.1.** Step 22 conditions on the signed high-dose 500 nm coefficient. Of the three selected sets, complement showed an excess above this matched background (+0.457 log2 units, BH-adjusted P = 0.00015). Ciliary and homeostatic markers declined more strongly in the 500 nm series, with little evidence of additional set-specific excess. These comparisons are exploratory and use estimated effects from the same cultures. [Matched results](results/amplitude/set_excess_over_amplitude.tsv).
