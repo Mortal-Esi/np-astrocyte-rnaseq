@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the two primary studies referenced in the README."
+type: software
+title: "Complement gene expression in rat astrocyte cultures exposed to 50 or 500 nm polystyrene particles at equal nominal mass concentrations — reproducibility materials"
+authors:
+  - family-names: Eslami
+    given-names: Mohammad Javad
+    orcid: "https://orcid.org/0009-0009-9338-6726"
+repository-code: "https://github.com/Mortal-Esi/np-astrocyte-rnaseq"
+version: "1.4.0"
+doi: "10.5281/zenodo.25132940"
+url: "https://github.com/Mortal-Esi/np-astrocyte-rnaseq/releases/tag/v1.4.0"
