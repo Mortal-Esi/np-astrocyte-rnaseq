@@ -1,0 +1,19 @@
+gene_id	gene_symbol	matrix_symbol	method	libraries_ge10	eligible
+ENSRNOG00000028896	A2m	A2m	exact rat symbol	0	FALSE
+ENSRNOG00000006949	C1qbp	C1qbp	exact rat symbol	6	TRUE
+ENSRNOG00000011796	C1r	C1r	exact rat symbol	6	TRUE
+ENSRNOG00000011718	C1rl	C1rl	exact rat symbol	6	TRUE
+ENSRNOG00000011971	C1s	C1s	exact rat symbol	6	TRUE
+ENSRNOG00000046834	C3	C3	exact rat symbol	6	TRUE
+ENSRNOG00000072842	C4a	C4a	exact rat symbol	6	TRUE
+ENSRNOG00000042821	Cd59b	Cd59	unique historical alias checked against Ensembl ID	6	TRUE
+ENSRNOG00000051235	Cfb	Cfb	exact rat symbol	6	TRUE
+ENSRNOG00000025811	Cfp	Cfp	exact rat symbol	6	TRUE
+ENSRNOG00000016460	Clu	Clu	exact rat symbol	6	TRUE
+ENSRNOG00000008193	Cr1l	Cr1l	exact rat symbol	6	TRUE
+ENSRNOG00000000053	Crp	Crp	exact rat symbol	0	FALSE
+ENSRNOG00000001827	Masp1	Masp1	exact rat symbol	6	TRUE
+ENSRNOG00000011258	Masp2	Masp2	exact rat symbol	6	TRUE
+ENSRNOG00000046799	Phb1	Phb	unique historical alias checked against Ensembl ID	6	TRUE
+ENSRNOG00000007457	Serping1	Serping1	exact rat symbol	6	TRUE
+ENSRNOG00000003562	Susd4	Susd4	exact rat symbol	6	TRUE

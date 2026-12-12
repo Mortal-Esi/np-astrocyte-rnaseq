@@ -1,0 +1,11 @@
+suppressPackageStartupMessages(library(DESeq2))
+source("scripts/common.R")
+s <- read.csv(file.path(root,"samples.csv"),row.names=1);s$group <- relevel(factor(s$group),"50A")
+tx <- readRDS(file.path(root,"results/tximport/txi.rds"))
+prev <- rd("results/interaction/interaction_genes.tsv.gz")
+for(k in c("counts","length","abundance")) tx[[k]] <- tx[[k]][prev$gene_id,]
+d <- DESeq(DESeqDataSetFromTximport(tx,s,~group),quiet=T)
+r <- results(d,contrast=list(c("group_50D_vs_50A","group_500A_vs_50A"),"group_500D_vs_50A"),alpha=.05)
+check("A with archived coefficient order: LFC",r$log2FoldChange,prev$unblocked_log2)
+check("A with archived coefficient order: adjusted P",r$padj,prev$unblocked_padj)
+put(do.call(rbind,checks),file.path(cache,"order.tsv"))

@@ -1,0 +1,660 @@
+path	disposition	bytes	sha256	source_or_route	scope
+.RData	exclude			See reproducibility_instructions.md or redistribution_notes.md	Unnecessary private workspace
+.Rhistory	exclude			See reproducibility_instructions.md or redistribution_notes.md	Unnecessary private session history
+.Rproj.user/	exclude			See reproducibility_instructions.md or redistribution_notes.md	Unnecessary local IDE state
+.git/	exclude			See reproducibility_instructions.md or redistribution_notes.md	Local repository database and history
+.gitignore	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+CHANGELOG.md	include	1027	22b07670b99002af1984d0c3cf2366b232014db200f41c750dcdeb4b3e0b467a	v1.4.0 release preparation	v1.4.0 public payload
+CITATION.cff	include	511	017f373359b527100410dde5bd8440725db260ec3b704a0407ef9e6db0d52142	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+LICENSE.md	include	908	7e4b64849b067269bf56e492532f5c35f27568ae15e2780649396d16d223e0eb	v1.4.0 release preparation	v1.4.0 public payload
+README.md	include	2715	d97149997998f01a1ee855d320016966534f465dd2138280a0496e0793d1fa0d	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+SRR_Acc_List.txt	include	384	1e2c83cce453e50a6f66a49b5ab3965389310511bb6a1c75a07db470975b3d98	baseline tracked file	v1.4.0 public payload
+SraRunTable.csv	include	17027	1563854c60123c1cb5d3dfc7a8bb3a2b19138a86387ef1aca9fe4aa1bdb10431	baseline tracked file	v1.4.0 public payload
+Toxicology_Research_final.zip	exclude			See reproducibility_instructions.md or redistribution_notes.md	Private editorial submission packet; identifier only in provenance/revision_identity.tsv
+claude/STATUS.md	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Editorial or working record
+data/authors/GSE256038_DifferentialExpression_MicroPlastics_Astrocytes_Gill_50.tsv.gz	fetch_on_demand		3b8b34943ac58e2f31cae2e0649596b1d2c9c6f53441f323e8f84e7c035cc56d	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256038/suppl/GSE256038_DifferentialExpression_MicroPlastics_Astrocytes_Gill_50.tsv.gz	authors; use scripts/fetch_inputs.py
+data/authors/GSE256038_DifferentialExpression_MicroPlastics_Astrocytes_Gill_500.tsv.gz	fetch_on_demand		251cdd2fc348d6317e21f1e9658af713e07b0f3158324bb9b148cd27c1f52860	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256038/suppl/GSE256038_DifferentialExpression_MicroPlastics_Astrocytes_Gill_500.tsv.gz	authors; use scripts/fetch_inputs.py
+data/biosamples.xml	fetch_on_demand		ab0f246714f422045b3c5f70a8ceae3ae7866fefb05a74e7cd8ab714fc0d7bc5	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&retmode=xml&id=39986503,39986504,39986505,39986506,39986507,39986508,39986509,39986510,39986511,39986512,39986513,39986514,39986515,39986516,39986517,39986518,39986519,39986520,39986521,39986522,39986523,39986524,39986525,39986526,39986527,39986528,39986529,39986530,39986531,39986532,39986533,39986534	biosamples; use scripts/fetch_inputs.py
+data/marker_sources/PanglaoDB_markers_27_Mar_2020.tsv.gz	fetch_on_demand		6779952ad40aa5a124de7bd0e18975c6630bd6006d6b3ef210a916caaa6b53c9	https://panglaodb.se/markers/PanglaoDB_markers_27_Mar_2020.tsv.gz	Upstream complete table, source URL and SHA in data/marker_sources/SOURCES.md
+data/marker_sources/SOURCES.md	include	1110	2ddedecfb5e58f0d572256d67b10b7642249a913115711a3576d29dd356d6fd7	baseline tracked file	v1.4.0 public payload
+data/marker_sources/liddelow_audit.tsv	include	2315	7314e96927cdd524b665548814d0e07beda399c3161aa326edd4e82122aab843	baseline tracked file	v1.4.0 public payload
+data/marker_sources/sets_source.tsv	include	31665	d43e5951c0f5872732a49c005f6d25fe5a5aef9a4309eca169e3879117dd72e8	baseline tracked file	v1.4.0 public payload
+data/raw/SRR28006120_1.fastq.gz	fetch_on_demand	682340298	b0a49580bca6fc096c13607e8482352bbcb54f83c9d233d854178ac9ccb3f161	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/020/SRR28006120/SRR28006120_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006120_2.fastq.gz	fetch_on_demand	683467690	0f07b4f2d9b66791bc9f1117a5640cdf440f2b4d666dd5f94ac8e68e95d37479	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/020/SRR28006120/SRR28006120_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006121_1.fastq.gz	fetch_on_demand	512490240	dc9fdfcae4162ec89280a8131f425f261829eb312ca3993cf4281c21e0871a5e	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/021/SRR28006121/SRR28006121_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006121_2.fastq.gz	fetch_on_demand	513044314	56ca4ac4dc9c7e1eb7aa53bb2b7965c7e22e1dd6ad18fafc1251b450722b18a8	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/021/SRR28006121/SRR28006121_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006122_1.fastq.gz	fetch_on_demand	531351023	81ed83d30a8719ef65e1232578a8b18185d9970776f2c1236334e2ba6bff7bb2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/022/SRR28006122/SRR28006122_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006122_2.fastq.gz	fetch_on_demand	531971396	67a461c9094d06d963f13a9cb1e3ca24f54f436daef9642763cd7a150a36d34a	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/022/SRR28006122/SRR28006122_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006123_1.fastq.gz	fetch_on_demand	579834384	eea002399e5f0fdfdca20e3226e04f4a42cf5d69679329047d18a6270a373158	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/023/SRR28006123/SRR28006123_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006123_2.fastq.gz	fetch_on_demand	580919082	862970cb8f3969c9156761e84dd45f90ef199d14b9604a1cf7b9ff30c8fb7412	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/023/SRR28006123/SRR28006123_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006124_1.fastq.gz	fetch_on_demand	664822212	e69aa98d13878ddd2dcb5ec9feaccfa898ac6f2073d1f06309ea6b282107e023	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/024/SRR28006124/SRR28006124_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006124_2.fastq.gz	fetch_on_demand	665877947	100c5cfe01e41a872fcbdd9344ccb448aae2df980f19afb06dee6074e6c75060	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/024/SRR28006124/SRR28006124_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006125_1.fastq.gz	fetch_on_demand	503776677	041b723624514054734ead57567bebad33f5c3156afec4df45c308f46e30b2f9	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/025/SRR28006125/SRR28006125_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006125_2.fastq.gz	fetch_on_demand	504909175	cf3c3557d2ac2cdcdccecfd5e49363fc2dfe4a8676a4fff645cd251a872e887d	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/025/SRR28006125/SRR28006125_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006126_1.fastq.gz	fetch_on_demand	594261684	8321f448631afe6fd1bff01fa2268a163ed6522d832b3ee85b3d5bceef084324	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/026/SRR28006126/SRR28006126_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006126_2.fastq.gz	fetch_on_demand	595184081	583239429d40656cf6631a25f780b602b8e5d120b84f0fa0072709b47cf2e157	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/026/SRR28006126/SRR28006126_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006127_1.fastq.gz	fetch_on_demand	460190707	6c77b62c7b3464bb1fce53c55860df1f9c1bdec75cb239b2f0df493a76dfb558	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/027/SRR28006127/SRR28006127_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006127_2.fastq.gz	fetch_on_demand	461259471	357a3b75b852b985550f80771bb9291e294d3d4147d8a0b9913aed5669ec4421	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/027/SRR28006127/SRR28006127_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006128_1.fastq.gz	fetch_on_demand	543076744	ba5a4edde28cb8e8ffbdd1491f39ee64058a00feb035bf29c2f11a4548b29bf2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/028/SRR28006128/SRR28006128_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006128_2.fastq.gz	fetch_on_demand	544054899	2aac88e3c67248c22fe8b3ce7001e8515a1e30fc45d8343525598c5e0f35ff42	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/028/SRR28006128/SRR28006128_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006129_1.fastq.gz	fetch_on_demand	517464977	8905d783ec6357509f2fc86a46b6fede918519d9f91ce93d925d2f987f03372c	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/029/SRR28006129/SRR28006129_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006129_2.fastq.gz	fetch_on_demand	518471238	37922a75be1906486de8c5ce40829110ad3cb120309a5cd4e3e4c2d858d2f920	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/029/SRR28006129/SRR28006129_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006130_1.fastq.gz	fetch_on_demand	587012869	9ac7302f661f5ef48803c367493982856d731f2cb8993074f83f50a1f2e0ed3b	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/030/SRR28006130/SRR28006130_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006130_2.fastq.gz	fetch_on_demand	588242282	574df3addf9e1f7a758ee47db43a2090869caf0133e736cd4b4a110f7809ed0b	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/030/SRR28006130/SRR28006130_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006131_1.fastq.gz	fetch_on_demand	555587821	0570e5a2a484e2cb2a6a77bc65fcc07c7eced750c59f2f3bb8803565bae0d42c	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/031/SRR28006131/SRR28006131_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006131_2.fastq.gz	fetch_on_demand	556574992	7e8b5e493302a6ceefd3be20444d6bc8440fc1f8611d2cdb51e412181c4f925e	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/031/SRR28006131/SRR28006131_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006132_1.fastq.gz	fetch_on_demand	582577417	568d885b473a48878d03ff7316dd3f99609464128fff02f87e13f9a46ceefec5	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/032/SRR28006132/SRR28006132_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006132_2.fastq.gz	fetch_on_demand	583609417	d242efd85e26ea3efaf0adb01bd32e8ea4e03c0b535e7b4faaad9d9e43d04934	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/032/SRR28006132/SRR28006132_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006133_1.fastq.gz	fetch_on_demand	622465315	ed2f5add5e2bff8cce376cd4235d85d5a7f54a664118cedab3cb1b6fa3fdae04	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/033/SRR28006133/SRR28006133_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006133_2.fastq.gz	fetch_on_demand	623559832	293ad434e2465b66419494e2e10541f540f922dec74405d9719b094a90953864	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/033/SRR28006133/SRR28006133_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006134_1.fastq.gz	fetch_on_demand	587632221	324abb521f4f0416e063aa5e40253bca936972e8a4c51196a2d19018c0f28816	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/034/SRR28006134/SRR28006134_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006134_2.fastq.gz	fetch_on_demand	588776216	6487b2e92b697a76fc3bc549f14e185ae031552c10db77507c52efc275f3428e	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/034/SRR28006134/SRR28006134_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006135_1.fastq.gz	fetch_on_demand	558624753	7d5c05ad2dc75ddcf1f9c693cdaa6cf06fcdc65cb8954fdf72f7a08318d3a217	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/035/SRR28006135/SRR28006135_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006135_2.fastq.gz	fetch_on_demand	559652450	f40cf0cd9e493ca9290ad6245709c59842c9a9239e466259ba37110786dd1952	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/035/SRR28006135/SRR28006135_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006136_1.fastq.gz	fetch_on_demand	632822630	cc9f6623533ecdb2751b067bcaa1523039a71db8e6d38b710416e2bf375f6806	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/036/SRR28006136/SRR28006136_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006136_2.fastq.gz	fetch_on_demand	634016536	3c62c208922d5a1120d5ade6d5058c7cffae16a104e4e68a448c7d9c16154dd1	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/036/SRR28006136/SRR28006136_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006137_1.fastq.gz	fetch_on_demand	433189601	e74bb114455ad0e143e0b607cf1c8fcf2a83c63fba143e0f90c4a59d5e46a699	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/037/SRR28006137/SRR28006137_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006137_2.fastq.gz	fetch_on_demand	433953732	2fdf888c3fe20ea6654120fd9d7681e37d86656d63bb78247567b6b1c927df4c	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/037/SRR28006137/SRR28006137_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006138_1.fastq.gz	fetch_on_demand	520154519	3ad56be6b9d36c185346f50ee47089418014055d524a9c4d8478d2509621cf0e	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/038/SRR28006138/SRR28006138_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006138_2.fastq.gz	fetch_on_demand	521030596	0a7e780949a6063aa7b900b21db68e642b20f1b5b8d09dfa2f3fdd3665e71bb2	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/038/SRR28006138/SRR28006138_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006139_1.fastq.gz	fetch_on_demand	545684218	d646666ec0a4d02b2c069f8676b045948da1f1cae875ae8a730039ac44f5431f	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/039/SRR28006139/SRR28006139_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006139_2.fastq.gz	fetch_on_demand	546678282	5f72528f4ed42f208a65462d9dacbd5e4f250247410b38f53ad4fc96036969a3	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/039/SRR28006139/SRR28006139_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006140_1.fastq.gz	fetch_on_demand	375276393	ea63849953b6a7bf6fa2373911d132dfca46ce254d9060fda0d348d884a44082	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/040/SRR28006140/SRR28006140_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006140_2.fastq.gz	fetch_on_demand	375877417	01d2ad99ceb58ac9ffc254b5883fc8fccadec86afb813ef4289c8c6f3b0424a8	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/040/SRR28006140/SRR28006140_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006141_1.fastq.gz	fetch_on_demand	496207905	bf294f2983dbe5ea970431fb021cf340199b5b1caa129efe101bf75639aacfa5	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/041/SRR28006141/SRR28006141_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006141_2.fastq.gz	fetch_on_demand	496954332	bd9b4e7772c583e1bf5c1b0f6da46a704eda7938a166feaee7cdb97bebef0124	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/041/SRR28006141/SRR28006141_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006142_1.fastq.gz	fetch_on_demand	564976322	2b722a3599763f96f93d37af9a310b49e1d165d7dc42d8947e21db525395230c	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/042/SRR28006142/SRR28006142_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006142_2.fastq.gz	fetch_on_demand	566030220	ed5d0f3a308c7f1c47b7996f07ef99c1b0cd94e8c9df1e60c43321a72d74b5e5	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/042/SRR28006142/SRR28006142_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006143_1.fastq.gz	fetch_on_demand	593655787	d7be80cd223cda4019267a7e4a9d433b91cffc3698a2e20b9e65ce86aa429454	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/043/SRR28006143/SRR28006143_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006143_2.fastq.gz	fetch_on_demand	594777593	b9b79cfefc25be4a84f06f64e6b65a6153b54970ffe55b73ec54a8afc1bf8217	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/043/SRR28006143/SRR28006143_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006144_1.fastq.gz	fetch_on_demand	518999600	8401f18d2e9e2b6178b3c3f0bb95e3b7254abe0cb7e69b3ae5c7972c3c837363	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/044/SRR28006144/SRR28006144_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006144_2.fastq.gz	fetch_on_demand	520166996	eb48debc65c114add0625b269570424cd3bc3a0090cc1024aea2e13696411903	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/044/SRR28006144/SRR28006144_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006145_1.fastq.gz	fetch_on_demand	568501403	bd6a7dc58f445565f1ffcf97ed99459bccd200355586b7f3b22b2a8ea8a17afe	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/045/SRR28006145/SRR28006145_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006145_2.fastq.gz	fetch_on_demand	569484401	6cef6fd29a121736103c775185e79e43bc3742b4b4b33e896c596c81160ebe43	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/045/SRR28006145/SRR28006145_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006146_1.fastq.gz	fetch_on_demand	574597241	91a37e220a178c45c2aa4ce33f68631a21792be6ff74597355726b20110387a7	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/046/SRR28006146/SRR28006146_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006146_2.fastq.gz	fetch_on_demand	575707403	8c75b7569de282bf91d8de4ea631dd035c9b745e9ac5a7dd25e1aaa5ade9cbba	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/046/SRR28006146/SRR28006146_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006147_1.fastq.gz	fetch_on_demand	516737399	4b3abf5cb9aa9ebf206558a5537907391fd7ab66922dd0b603a52ef56112a1ec	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/047/SRR28006147/SRR28006147_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006147_2.fastq.gz	fetch_on_demand	517678281	748f71e98aa86fbc8cbb01d804a670e48b08e32fa60cca44e59c1abd9b7c8fc4	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/047/SRR28006147/SRR28006147_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006148_1.fastq.gz	fetch_on_demand	556619112	10d7ba437a518b6719e6e90e38da623ec3f78ab5a89790cb7be6be7119848b51	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/048/SRR28006148/SRR28006148_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006148_2.fastq.gz	fetch_on_demand	557635155	22b561aa94c019d13f14e88dd6bf5e0d95b766cb01a8221a99d14ac7bbef9be0	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/048/SRR28006148/SRR28006148_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006149_1.fastq.gz	fetch_on_demand	553463777	d65e7ed6322706588f46686815e9d71ac2f4fbb14b12ca9ebf6524f1f6f30b05	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/049/SRR28006149/SRR28006149_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006149_2.fastq.gz	fetch_on_demand	554414255	beb2955e36c00c336d944cd6cf8e275510201e7890e0fcb3f24ee9b34f69eb6b	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/049/SRR28006149/SRR28006149_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006150_1.fastq.gz	fetch_on_demand	529786973	dbafb1fc75fd481e1b07977d1e3c38af6150258c7fe429fc9fdf4b39610732a6	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/050/SRR28006150/SRR28006150_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006150_2.fastq.gz	fetch_on_demand	530547934	bd010ae31446fc173323f6eac2e177f0c3b54e2136585b1f7c770b3d43e87874	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/050/SRR28006150/SRR28006150_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006151_1.fastq.gz	fetch_on_demand	503028917	7e5b7ea7ee6b5ab5145d2616c6828bc005ef48b5617571976d373ccaaa9d3cba	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/051/SRR28006151/SRR28006151_1.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/raw/SRR28006151_2.fastq.gz	fetch_on_demand	503959968	b0a3e4f2a30268dfee06d5eb85d0b8ea7644753ae435f945971b67459383582b	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR280/051/SRR28006151/SRR28006151_2.fastq.gz	Original FASTQ; ENA MD5 also in provenance/verified_fastq_checksums.tsv
+data/ref/REFERENCE_VERSION.txt	include	236	67eef11882912754eb752b94c5124963c35938e9f7631f53518b1a9673a8c4e4	baseline tracked file	v1.4.0 public payload
+data/ref/Rattus_norvegicus.GRCr8.116.gtf.gz	include	23181146	e025aa7eeefa74e896fdfdf760d01166d8e3ba9d99ba1de2f1b004925f41d338	archived untracked reconstruction input	v1.4.0 public payload
+data/ref/Rattus_norvegicus.GRCr8.cdna.all.fa.gz	fetch_on_demand		4f83911b79031aada477d5b6f1d820777c5f0402c594cc1dbb52ac5d0b0fb3c7	https://ftp.ensembl.org/pub/release-116/fasta/rattus_norvegicus/cdna/Rattus_norvegicus.GRCr8.cdna.all.fa.gz	reference; use scripts/fetch_inputs.py
+data/ref/Rattus_norvegicus.GRCr8.ncrna.fa.gz	fetch_on_demand		e0f3beb71ccfcd8300582a1d60c60fd61f7817c2bb6cd2db7f873235079fb07a	https://ftp.ensembl.org/pub/release-116/fasta/rattus_norvegicus/ncrna/Rattus_norvegicus.GRCr8.ncrna.fa.gz	reference; use scripts/fetch_inputs.py
+data/ref/salmon_index/	regenerate			See reproducibility_instructions.md or redistribution_notes.md	Rebuild from the two pinned FASTAs with scripts/03_salmon_index.sh
+dependency_manifest.tsv	include	21090	7e1b50d4e10fe03fb7c404d9b98afd89d623fa7c8a2ccdbaf1c499fe706bc226	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+env/environment.yml	include	2518	0435dbce133e52ea5a8f31b06925d15cf8b0e496ace2f4b406639ccc70fb4465	baseline tracked file	v1.4.0 public payload
+investigations/external_complement_assessment/README.md	include	1991	201439ff6d6718b7bed9c0ecd1098f2c898528ad44ff4cc18a51a2372ae85a36	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/assessment_report.md	include	6235	081ac5da511cce8bd789f02e6be28597142f2c3af6c17228dd330085f7503754	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/external_dataset_feasibility.tsv	include	1204	f4d30de8beeaf34c4e636f642dd1880c6b0fabd35a29610de3b108d19dec0b81	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/figures/gene_effects.pdf	include	6066	609888b1bf8b0989199ac119d3f8a7a9be02b77da1967e5690aa37fd367851ce	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/figures/library_scores.pdf	include	5029	ba2e6d4ff2f13f1d7af6a8324720f2abd4202def773ab493538dc9794b9c3a21	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/freeze.sha256	include	272	59e5fae2c8513ace9651705363f098c2ecc8abaf30664497a75fc8e182b449a8	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/frozen_analysis_plan.md	include	2095	4b6c03a8cb73c93dbde8837ee3719feeff241bbaefa68a1f25a19797469f01b2	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/frozen_members.tsv	include	451	f487a83ab2253d340eaa370ecdcff58602f1689f030d2442d6e87ce92baf406a	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/gene_level_results.tsv	include	5006	f1c71b703c86b3703419c91d6fbeb7e8505fdbb2913f62ea6d2f309d6ce57d9e	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/gene_mapping.tsv	include	1085	7f8c601d8356f03c4cc33213ad539cea638f00438e16f334c83880d95db1cfef	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/gene_set_results.tsv	include	408	7ba2971053b6fc0afe281776f351ec4085c6127aa33929e11d0f4b7d186cbe44	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/genome_wide_DESeq2.tsv	include	1350382	c15b0f9a01950736c6ff11a966e06c4bc315c7890e58cc4032193a7b9c74d40c	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/inputs.sha256	include	617	c8f89c0058ead9e2a91376aa68585ef5d1edd7ca038a563f92cc8c09382d9ce4	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/inputs/ENA.tsv	include	1295	d72878bdcc5ee0ed163e95bea0a7b848439aa82ad41143250c9bc140c0dfefc0	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/inputs/ENA_project.xml	fetch_on_demand		492a04c0dc49111aae6e3736920dfc404170b5925289539f1151cfb1d7fa2cad	https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB90554	feasibility; use scripts/fetch_inputs.py
+investigations/external_complement_assessment/inputs/GSE243612.soft.gz	fetch_on_demand		bd7e6c9eb80c114ce447ade496906425e69ed52175d59899eba455a116de3ead	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243612/soft/GSE243612_family.soft.gz	microglia; use scripts/fetch_inputs.py
+investigations/external_complement_assessment/inputs/GSE264018.soft.gz	fetch_on_demand		2ae971c5521b84dd648169a0fec35eded49e72b71e03fd74bc97f48b5d482fba	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE264nnn/GSE264018/soft/GSE264018_family.soft.gz	feasibility; use scripts/fetch_inputs.py
+investigations/external_complement_assessment/inputs/counts.gz	fetch_on_demand		3272819a889965d2e8657a1e42d5ed1ac20be4c9ecb586cdff00f4b7a272222b	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243612/suppl/GSE243612_raw_counts.txt.gz	microglia; use scripts/fetch_inputs.py
+investigations/external_complement_assessment/inputs/original_complement.tsv	include	2532	0323f505ab182b3edd5a481609137aed356a2183e6bf8cc49d06fcb21e7f70c4	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/inputs/samples.tar	fetch_on_demand		734f9b87a85a90edb488216b5364b582388dae17241a67a661a2838430a10e05	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243612/suppl/GSE243612_RAW.tar	microglia; use scripts/fetch_inputs.py
+investigations/external_complement_assessment/leave_one_gene_out.tsv	include	380	83bb50dd25ef774c8d4274ef45b642f39bf1869ce51b05aa04b2439f8a104e95	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/manuscript_recommendations.md	include	1219	5542d347178b824aedbb2492ac5adbd2ca4a219401228f0cd35c7e19471de8e4	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/metadata_audit.tsv	include	1516	1b9c00429b8e252080a0bb62dd6a93d35f4895c3caab391ec67ae74be30d3022	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/permutations.tsv	include	699	4f3ea32cedd77db950c6c547190d2b4c2212dcc29f23efb90a6e9530eb71b34c	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/sample_scores.tsv	include	1797	77e0eb6ee43c03ce51c8892b32040fbcb4a96d93f5bacf666239f6e1f6f2aa9c	completed external_complement_assessment	v1.4.0 public payload
+investigations/external_complement_assessment/scripts/analyze.R	include	4929	4f86cc6dc7886f4aeb0a3c895e44a741433f66e343ec101ca271018f0e4bb065	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/external_complement_assessment/scripts/metadata.py	include	1929	e234e2832e9bb93a0af274eed7c7940f056401dfddd73e8cf3090d14c98c455d	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/external_complement_assessment/sessionInfo.txt	include	2258	31e6c000a7f77510620a271c5dfab3d9d4a905e6bd7d18d9c3060d1a0891ec11	completed external_complement_assessment	v1.4.0 public payload
+investigations/sample_block_final_audit/R_session.txt	include	3688	d0969a5471e639caf0228a21fac9f11d09175aea77a107235cd205d63a5aa268	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/alignment_test.tsv	include	66	c04f6bfaace3b2b771b565b3ebd5c0c5afda92ced52e5718ec51632d25f525f4	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/alignments.tsv	include	886	85e34ae2f7b9538fd2954030e240d17db872d17b0710b02ee6e864e9eba8dcaf	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/complement_enrichment_comparison.tsv	include	1145	46c23adb162631bdcdc82496d635a0e062604a37b89ab237c6f341fe9f965ead	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/complement_gene_comparison.tsv	include	9258	f3a29ed19bae489ee19bcd2c783023d5df812d5f87a12338fba7c917cfcad08a	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/complement_score_comparison.tsv	include	7975	3626b6a2e0b3a0efcc7ad3b7ee1b74f688beb51e3976c1f400790ec90c2f4715	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/experimental_unit_assessment.md	include	4342	b7b95210310f81ea1fe01caeca1c9ca435f59a62f8be76d957a0826674955e6a	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/figures/alignments.pdf	include	4943	053807083a40635bf634ff16aaa81b6d6d6efa716a48f12ab6509fbfbd0d78a1	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/figures/complement_effects.pdf	include	5743	857c551214308685c8dfc8e6a5d7ed48da2c4e73b4bf50e2d243391a0af65031	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/figures/fixed_vs_rebuilt.pdf	include	5288	667c6413ffea544da738a9501dc3c3927578ce6d57c140ad239f210f058e2ffc	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/figures/prediction_null.pdf	include	4889	cdbbe1ef816a5abcd58dd9023147e29b41fc0d0095828ed8b222ece8bed6b34a	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/figures/residual_correlations.pdf	include	10834	22df8732a4ab5969d29a4d878599bd205474b4f1dc1176f8362d89ab51f5480b	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/figures/residual_pca.pdf	include	7662	2bdcdffa4bdd46514fe15cfce2914e3609279237aa1c409ef669d961555fa039	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/final_audit_report.md	include	13195	ebbfbd5212af8208346e5199f5bc9f65a07ce284cfcac493e296f51d9b713322	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/gene_models.tsv.gz	include	3832142	97b6d75de06c0c310abd365af698a05ba00f07f5a50f582939372f67d160b64d	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/input_manifest.tsv	include	14619	762a9bb246150ace0a4bc343c37dcb5fb3d89fca0c2224e32006cba0da016229	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/library_scores_by_model.tsv	include	19783	0e7c1ed7891b449afceafe7666cbe62119dc0df3798c71e732e895ec60c00549	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/manuscript_recommendations.md	include	3017	fb50428ecd898ed425cf43aad6e19cf17158b4ad52727be294a8e89a42beaa25	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/matching_weights_by_model.tsv	include	451455	3353b021b50f338d3cc01a92fc21596afb4630c4101107bfe2eee492c97466f5	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/model_comparison.tsv	include	1708	4577bf169f065dd8e8ea29cd10bb2969ab643bad21e96b543a51c77be2f30b0c	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/pairwise_models.tsv	include	254	75c3535a69f85b961050f07c7b63d5b5a9cc8595b459679dd29fb432e0942706	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/prediction.tsv	include	683	a7a0735c238ff353fc87e721447c1c66467b12646bfe6c5ff99c75705f3d1627	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/prediction_features.tsv	include	109155	6d71e8f50e5f66f92cd79c75772dd12bbd7167cc0bedda1ca91f55beaf9a1512	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/reproducibility_log.md	include	5076	c300eca2dc6fcf4a6266078e06ab4482fe3d4d3890d80fee162f5705e4836eba	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/reproduction_check.tsv	include	7563	ce4a92ca6dc4be6ca5caf0d0ada645d4bda008fef037d554373cc5a8c9fb8f37	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/residual_correlations.tsv	include	19288	aaa84b405e23d4264cde887791f3e73547b23f41f433d852b3bc602e86611159	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/residual_pca.tsv	include	1836	b1f12ccfb0ec42e3e527950a18e3355431e1a17ea3a3f421863aa097f4927f7c	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/restricted_nulls.tsv.gz	include	283758	bf0007db27d7fc85c9101200a75a67fdab49a0343e2442a78c35fee9681ec497	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/sample_order.tsv	include	3242	67c0833a1121415aed6a05f6631d1ec4a1ecf11ce1a68f30e610a7d3e1a86b07	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/common.R	include	976	df0a7c4dfaf6ed7ee9a25ab3de4de1b5345d2a59c52c5c9a31fc3a6d24d1b304	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/fit.R	include	6873	5583480d3e101db69c29a45b4233ed0f977ee2353da137cfea56044d21cc8a9c	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/gtf_map.py	include	376	6a93b4151111808fb9274e602e98d02349bc0d4ee1adfc010805ba7c0f414798	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/manifest.py	include	4376	7db1cec653801aeff70d97aa5595ed38decc5cc907745184bbc54da7c9f89ecd	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/order_check.R	include	752	55c5d899d2d36f1eacc885392e04a08824136939aa5d4134f8dae0dc91016121	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/run.sh	include	487	68a594718df86f2b26d6a9c0699b8df1da56f9adc3946d6da56c0fe992b90372	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/scores.R	include	5331	c6dae67517000c5fe85b3bd16d35330b89f0bcab540441382835492b770589e3	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/structure.R	include	5810	cc2f72ce297a23f6d5f8e683535cc6068c99225d092f0995b4079d50ed0ce6eb	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/scripts/verify.R	include	1153	56ae701d655c47d1d0111d6bb513d35e16b93e38434b62d0cc2ee9fcf6374db7	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_final_audit/structure_statistics.tsv	include	441	d42281931ce2a3efc915b19eb96972c5b5042a71f6bdcce5f84167ad19ab36a0	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/suffix_contrasts.tsv	include	5720	97015e3339b7ef2c915845f9c706525086e9fc78864ab6eabe41629601e1c0e9	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_final_audit/weight_similarity.tsv	include	670	6c2ee2b41e014789d3b3ef94b47be127a994f599ef64fd91afacf2b02edf8951	completed sample_block_final_audit	v1.4.0 public payload
+investigations/sample_block_origin/README.md	include	1399	6758e3b640042589218000efa2bb0b5c658388a6cdd581f161024622462360e5	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/R_environment.txt	include	1660	beda0f85141f4b6420fa999d4a27985945b16858eeb36ec2dade57f47e801e45	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/confusion.tsv	include	112	0ee662ab7a946ed9666b00c517a36ccd39b4f96e1d50c41ee579a11dd17415b9	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/cross_series_alignments.tsv	include	664	0d51dc4ddba6c8885af7ea8a4daee2fab4caf17a7dcab53af95569e93684df64	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/evidence_matrix.tsv	include	2017	09ca2cc73dcc1dcc9563fdadf6272ca13596571160b1bd0c92c16b524ed4d7cd	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/fastq_header_audit.tsv	include	34721	5b0c6e0dc997a9ac16e253ac4b249eacf6ef3640e4201eaef243db143eb0b42d	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/qc_distributions.pdf	include	28340	3af542ddd0b9941cf9d40307a2dce72ca2f6bc46ae32bba038cc80b2657c90d8	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/qc_distributions.png	include	334005	020473f1b23bd5dbc6be0a1bc84427fd4599f667e5fccfa5a7d8db3657870638	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/qc_heatmap.pdf	include	7761	066e9c4250d028ac55bdeb2d2ee8fa23597695f923c2ac0b50fe0d6b6855a80a	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/qc_heatmap.png	include	184643	62593447f5b9cd792fb3faeddd2dd95882fd84bbd80267754a39fd2695012f43	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/qc_pca.pdf	include	7212	80c842c047d2abd5f8c6a6da5fd22cda4faa2d3f6a7a0f23aead57ef19a09b3c	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/qc_pca.png	include	172433	a2d685d7529233e073bc02aa2d25157d3dca8f11730f58dacda06364482231b1	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/residual_structure.pdf	include	8270	8c7360546095ed0adea5452a59737b6635ba73cd0e6767327c0114f2b759f385	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/figures/residual_structure.png	include	202615	c55325026b3fc9cd0b1c0f267283773b4daff9f6f2eb87af5701f28c619ce332	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/fingerprint_input_pilot.tsv	include	429	d40cc1e7e3a6ec2fbe0a6d4e5d4592fc0f08b3637a2b3754f96f78fec017cb0f	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/fold_accuracy.tsv	include	76	d17bc6109e1f91a870185ce8df44f403939862eb3b3e11ca957902bb3c68b443	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/held_out_predictions.tsv	include	686	6b52c5a2eb2a434d40bb4090698a5be6244f781104059d1f27920e216ab687ce	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/input_sha256.tsv	include	1215	3f39d2e528c8c25be2f0f25c3ac3e861931fe01a278432046977b7fc35867cd4	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/investigation_report.md	include	11721	f5a5419d6b4648fbaddfd670804191ea20497fa9c8a895d5135149830aeb0e56	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/library_contrast.tsv	include	521	d911dc1c79b6b8ced1784cfe3425e8114296a10788d3a3cda91cebd7b52ea424	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/manuscript_recommendations.md	include	1530	ad8a7c8ee62470bd0606929977079542b0a8e50e8770f95aa81d049b29b271e9	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/model_comparison.tsv	include	632	0c5783756585682cb6666452d36050a3ef1ffb7ba921d88e730420a638435d9e	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/permutation_nulls.tsv	include	2270650	6cfa8d5efb2351977bbda2ccc93f211bda51fb1db1edbf7e472158765cd698e1	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/qc_metrics.tsv	include	5626	9d972cc844c2d972c900fcb211f640ae76ae2afeead7e86059cd56a381733d50	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/qc_tests.tsv	include	4157	a3d324405cb49f9f77c0a895c3fb0fc4ae9a9d867604df26d5b601896904f3ac	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/reproducibility_log.md	include	5333	9cac0aa0ee14df2131427b06c46b4a926d00bf2a11c0eab4c0bf2588506f1646	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/residual_correlations.tsv	include	19284	b590fd1421ba52f7b4cbf24686511b9a17e3d1ec0089388116231a6f8e04ace3	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/residual_pc.tsv	include	3422	6ec169a5282f834827adac961604d95436800df4dd0efbc30c7f544b0d997ed1	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/sample_influence.tsv	include	4744	cf11aa3a3bf6ae0528aaee7563a94c1677ab687cd6239325c53e8f27a426d9ee	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/sample_metadata_audit.tsv	include	81200	08e5df6e56719d26e3e411907bb5d1b0ea12cb67bc096b061cb531d678bd5025	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/scripts/alignment.R	include	672	12de48934a38ecba23d0fd070526bf7aaafe223d8fc84614ac3a43670959f425	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/complement.R	include	663	480d7c9e99de9dc090d4bdfd017f00400b7b1b943b8c388908aa2fb83fc71bbf	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/interior.py	include	1379	70089f50ee280ba0439ced35fe02667b893b36a17dd7e990d6fd38ebc388286a	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/join_sources.py	include	1318	0e79d6f966f678c0675da8cc7889d8d4b8dd66ba3bea4779f324133728e2e6f0	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/metadata.py	include	2878	dec20d2691fa330df3443df220fcb6c8158ca68e565522b1f7febdd572d1281c	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/models.R	include	1304	cffce5ebaa1fec325131fcbce14176552ed50336268528fff150f7087abc7861	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/pilot.py	include	937	d87d997842394dd267ed7b252a07bc0d5db16b50c41c484e899adc5893ad4494	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/qc.R	include	3036	a50e2bd8c27e2511b03d2c18569101725cfe6370694764369cc0f9e6be418dc4	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/structure.R	include	4053	634373c47073d40a4f87c1ddef503940062e04c97847499873f69d8ba6168627	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/windows.c	include	887	d951b6a4d108edf4048fe7f2a5e90b9516e87f04b36b11dadfa946467cfa3736	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/scripts/windows.py	include	1094	24c5dc7a38378837325dd3711c937948a27334c66c4e0670c23128c8830e4724	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+investigations/sample_block_origin/signature_members.tsv	include	1594	97f404431d8ca0732d4937455e0bfe789f79f3996d3c3eb39f6ac3279cfd375a	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/signature_scores.tsv	include	6979	28be9285357f71547838c8e8733b798bf20a403c492b4d4ab8e9ef4c14a886b3	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/signature_tests.tsv	include	4252	08354b5f262a52066b336041ec9e6f3fb6de15bdf4544b1228c98410529d82b4	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/sources/GSE256038_family.soft.gz	fetch_on_demand		fc1cd19d8debc0433fb4af8dd7a697522d0e62f6ecd6dca3f2252cf832612f89	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256038/soft/GSE256038_family.soft.gz	origin; use scripts/fetch_inputs.py
+investigations/sample_block_origin/sources/archived_enrichment.tsv	include	2334	45d21b25db8d6f11df74c78d4f02d225c3de72912a83001144443a29aa425bd4	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/sources/bioproject.xml	fetch_on_demand		c2c9549a8771631c0b74387d16d8157f6f1307026ea85bfee311312ad3e256d3	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=bioproject&id=1077930&retmode=xml	origin; use scripts/fetch_inputs.py
+investigations/sample_block_origin/sources/biosamples.xml	fetch_on_demand		ab0f246714f422045b3c5f70a8ceae3ae7866fefb05a74e7cd8ab714fc0d7bc5	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&retmode=xml&id=39986503,39986504,39986505,39986506,39986507,39986508,39986509,39986510,39986511,39986512,39986513,39986514,39986515,39986516,39986517,39986518,39986519,39986520,39986521,39986522,39986523,39986524,39986525,39986526,39986527,39986528,39986529,39986530,39986531,39986532,39986533,39986534	origin; use scripts/fetch_inputs.py
+investigations/sample_block_origin/sources/ena.tsv	include	4620	e66cacbee6998fcc58a5ff83c100316d0f52e46ec0ebe1eba8627be9cffe5283	completed sample_block_origin	v1.4.0 public payload
+investigations/sample_block_origin/sources/paper_supp.zip	fetch_on_demand		d40c22cc3d427799cc0f7bda78c7d551fd1064a7e4e9955db43ce5bf40d187d0	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10935329/supplementaryFiles	paper; use scripts/fetch_inputs.py
+investigations/sample_block_origin/statistical_results.tsv	include	1431	d9e1e012987247068f55577789b58d6a70297f4a926723d858be08882ffe0c38	completed sample_block_origin	v1.4.0 public payload
+manuscript/Cover_letter.docx	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Editorial or working record
+manuscript/Cover_letter.pdf	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Editorial or working record
+manuscript/Cover_letter.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Editorial or working record
+manuscript/Figures.zip	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript/Manuscript.docx	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript/Manuscript.md	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript/Manuscript.pdf	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript/response_to_review.md	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Editorial or working record
+manuscript/supplement/Additional_file_1.csv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript/supplement/Additional_file_1.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript/supplement/Additional_file_2.zip	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+manuscript_result_traceability.tsv	include	19481	3480dec125d078af671e9684fb5e34b6e28382d9b6d3bdfa2abd179433bafddd	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+manuscript_source/build.py	include	1272	62ceffca4fdc02dce44a6b1554503bc616ecc6e3f9331c674d31660fd642957c	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+manuscript_source/document.xml	exclude			Release scope	Private editorial material; outside release
+manuscript_source/parts.json	exclude			Release scope	Private editorial material; outside release
+manuscript_source/word_styles_and_layout.zip	exclude			Release scope	Private editorial material; outside release
+np-astrocyte-rnaseq.Rproj	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+presentation/README.md	include	3844	289208c45df97b7ddba5ddc12b5a8f4ef12d13a164f193502734e3cd4ba45924	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+presentation/legacy_supplements.py	include	2788	c3bcfe3841d87f7d0cf0033e386f893e09a4619e6dab0a896809fb176e6a3899	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/main_figures.py	include	764	aa19eea5a1ed5555aaf023f3b82a0ac1cc22c30c5075b9252d05a810d3389279	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/paired.R	include	905	b66a925207c18c2aeafdffa6aaf6b43ee9808353d8b8d8269eb78620462db6ce	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/prepress/Fig1.tiff	include	1799908	4e30d870818478a452d98e4a4b33e63759b971feadb9b342968ff16beec0b89f	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/prepress/Fig2.tiff	include	868996	1d4623168566711084ab8f8a49dbbe9fe1646e608bde6c35f41f14115add015e	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/prepress/Fig3.tiff	include	2553872	f315c6cb5a8d93b91060640b4428b2374ef9105235efadaf0fdc877eea232f69	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/rebuild_revision.py	include	11499	96f49e4c9653ae4965c0af03faead79ac1020b3ee3bca3278a2572536c50b18e	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/requirements.txt	include	99	82fd28db8876a7f32fb4194dd70718e455822713fcf5a214c94b26b2c01bc135	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/tables/table_1.tsv	include	205	5f964f78e430370e9028c6d392c79f7bcb5db0c82900cb866b6375c31c906a82	Independently exported scientific cells from privately held corrected manuscript	v1.4.0 public payload
+presentation/tables/table_2.tsv	include	157	aa0b66eaae7452dfbc0aa0fd783983b861f046c685afb6c2819c2a8428782e5d	Independently exported scientific cells from privately held corrected manuscript	v1.4.0 public payload
+presentation/tables/table_3.tsv	include	253	e5f58a7bf6eb22e854034ed3dee14e625798b90754fb8be5dc2c730263af199d	Independently exported scientific cells from privately held corrected manuscript	v1.4.0 public payload
+presentation/verify_exports.py	include	2663	5d26002b329285d4a8b4ef114c24d134edfd650f8d7c2f432f9f85ccda00bd25	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+presentation/verify_submission.py	include	12690	4fe2ee49063d56b0035b64669bac3a12a4e8568d246cd4ddacd7ac9e822e6d8d	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+proposed_changelog.md	exclude			Release scope	Replaced by CHANGELOG.md
+proprietary-fonts/	exclude			See reproducibility_instructions.md or redistribution_notes.md	Arial font binaries; use separately licensed local fonts for rendering
+provenance/disclosure_review.md	include	2605	31ad6345057502ac92aa571194818f94f88bdbab73a35f779e82d906e87b2f89	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+provenance/ena_fastq.tsv	include	8913	33e0dedc4de276b6ac6e64fe3ff0f7f48dfedeb97ca3ca0c49cce6c9ab8776e3	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+provenance/metadata/GSE243612.subset.soft.gz	include	385	385f6d3d3093679c15460b61479da15fdbe59054bc308a9368385c3a6066bd9d	Reduced field snapshot from cited public deposit	v1.4.0 public payload
+provenance/metadata/GSE256038.subset.soft.gz	include	2141	d0f81ccdfd03db2bb25f035b26b58a54a3b468c79ef7b176482e4fc291605fd1	Reduced field snapshot from cited public deposit	v1.4.0 public payload
+provenance/metadata/biosamples.subset.xml	include	18848	7b9a610aa4b62fbd057f29b6db7fe681817a11e5ac90de9b7ab6764055ce6591	Reduced field snapshot from cited public deposit	v1.4.0 public payload
+provenance/public_inputs.tsv	include	4699	92b1bdfe0bd0f154f178c3f1f90f0277e912f0b91e82cf3553d8080dc732300a	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+provenance/raw_restart.tsv	include	711	aa6bf13e99684a82c2713df21e94ab591b18e8457f9996d24cb62beb393c04cc	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+provenance/replay_comparisons.tsv	include	13107	f49661edc29e27e5b5e351a70f5ff45e50ece7b95a3c67db979340a5e0af43d7	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+provenance/revision_identity.tsv	include	1558	41378167cfea840e9bebc829e9e8838fe8df991b3948914b440294dc9255fe5a	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+provenance/salmon_index_info.json	include	888	17c16a096f0685c11096b823a1dae7725b2d2544ce566662ce42c876e9797f8b	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+provenance/script_portability.tsv	include	14717	9a690ebb4c98f78be78fbe984d5e686a09cf2932bf006d3dc227edc01451dcf8	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+provenance/verified_fastq_checksums.tsv	include	13763	7c739d092ec748f25f1a9757bc8d753d06263586e6ac3786bfd51e99ceae0be5	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+provenance/verify_payload.py	include	1077	bb1311c4cc8a303eacc8268ce52da2dd9de73ce07b6ef0429ce1003c38b19629	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+public_links.tsv	include	14448	ac827ab3bc46ef5d5219bc4982387e8fa94c98f4e6dfaa8d60d0620706d79ed0	Release audit, verified source provenance or proposed release documentation	v1.4.0 public payload
+public_release_manifest.tsv	self_index			Digest in external SHA256SUMS.txt	Included; self-hash recorded externally
+redistribution_notes.md	include	5328	4b91e626bee8b8ed43cbcbbd81009d646d413d840fc5b18a624205f955df732e	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+release_readiness_report.md	include	6315	cf421052c4d6bbfbea0d533bdfc093d23aff6324a4e3a50add6c81378a2461b1	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+reproducibility_instructions.md	include	15604	5bf9aba1469976c662d0cddb016f39d7beb670406fc59a4a6eda8261bdc0f3a1	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+results/amplitude/complement_genes.tsv	include	2532	0323f505ab182b3edd5a481609137aed356a2183e6bf8cc49d06fcb21e7f70c4	baseline tracked file	v1.4.0 public payload
+results/amplitude/external_matched.tsv	include	271	69d56e421425fdca6ac012a65a32b3a8514c8cbf9288e1d326e44c2e3caf4360	baseline tracked file	v1.4.0 public payload
+results/amplitude/global_amplitude.tsv	include	114	2a36796b57b44a56dc083a5ab4c8a94a484d3f218cad4628e0fcdd594e982d46	baseline tracked file	v1.4.0 public payload
+results/amplitude/sessionInfo.txt	include	1660	beda0f85141f4b6420fa999d4a27985945b16858eeb36ec2dade57f47e801e45	baseline tracked file	v1.4.0 public payload
+results/amplitude/set_excess_over_amplitude.tsv	include	497	aefc5b1db34fe45e563617d6a5f9f6329ebce1253e2ba220cd74ac3d67ab4fe1	baseline tracked file	v1.4.0 public payload
+results/amplitude/shrunken_amplitude.tsv	include	265	159ec35869da9cce8c2c47902a8598054bbb2aad7d5ee4ce56e3c2a641a20c52	baseline tracked file	v1.4.0 public payload
+results/authors_model/authors_model_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/authors_model/model_comparison.tsv	include	681	bd4f791f44b810010d8cf61950b43c951522385dbaf46469aec50c4765d032e2	baseline tracked file	v1.4.0 public payload
+results/block_validation/biosample_map.tsv	include	3654	c1532f449d6a1dbc6e5c5efa2d71c621a1d76e0f4e66c48966047886730393c7	baseline tracked file	v1.4.0 public payload
+results/block_validation/control_baselines.tsv	include	52	b96b217591993d58c57eb110c7ec630749b80eba1d7bb5b37759311865295823	baseline tracked file	v1.4.0 public payload
+results/block_validation/model_counts.tsv	include	387	2944026047815e3c8933deb807156c898d2ba6ed2576dd87a4f6a486e229a672	baseline tracked file	v1.4.0 public payload
+results/block_validation/permutation_summary.tsv	include	167	f581888975868e70f2f78c05738180fa667ad1726581ea499dd982a21478f6a4	baseline tracked file	v1.4.0 public payload
+results/block_validation/permuted_counts.tsv	include	512	12f8b4732a157cd1c8e5d9ad8afe878ebb56040d8eda86daf5aa45356f392c7a	baseline tracked file	v1.4.0 public payload
+results/block_validation/permuted_labels.tsv	include	7094	6ab6244c5d13231b7252a13c30627318e4d5f8c68e91ec4b66d46d2d55383e6f	baseline tracked file	v1.4.0 public payload
+results/confidence/confidence_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/confidence/high_confidence_DEGs_500nm.tsv	include	139741	ee503a08fc95c4414b27d9c76c790dfefa8f72004b27daf7d37df494d3a652e8	baseline tracked file	v1.4.0 public payload
+results/confidence/high_confidence_DEGs_50nm.tsv	include	48447	b3e0a5a24c77243042da83b9d9b06db1ccc90fcf8db9e67a184492ff04e0a50a	baseline tracked file	v1.4.0 public payload
+results/confidence/key_genes_verdict.tsv	include	1848	93ec5817b31e72521635e3787761e6faa0397fc1da2bd29c49c0924edcea43b3	baseline tracked file	v1.4.0 public payload
+results/confidence/pd_genes_paired.png	include	531857	017b9e6c99f9f38add36a878c41af1e036d84f13c7bb3b2ca578c1f6de36e116	baseline tracked file	v1.4.0 public payload
+results/deseq2/500B_vs_500A.tsv.gz	include	360751	8ef16e1ba714478781d01161cd87f4678f19726c620806781cc7dd645f5111f1	baseline tracked file	v1.4.0 public payload
+results/deseq2/500C_vs_500A.tsv.gz	include	407554	393c8c3b50d01953989848e4e1c600222d2e8c38aaa2236bb9ec932cf5088d4e	baseline tracked file	v1.4.0 public payload
+results/deseq2/500D_vs_500A.tsv.gz	include	484141	c996bbea00d6c6b237bf38b7675a38f7dde42e48ab80b2a5acf9bbb64319f609	baseline tracked file	v1.4.0 public payload
+results/deseq2/50B_vs_50A.tsv.gz	include	356423	27368e3ac1c9fb9b1e37c464f3df4acb7fa1f154ae25f788d05863056b2cc9b6	baseline tracked file	v1.4.0 public payload
+results/deseq2/50C_vs_50A.tsv.gz	include	397806	3a016a18304ad6e5d80d1f546d8e9e21ab182c5bfb341b877e54508ced923e10	baseline tracked file	v1.4.0 public payload
+results/deseq2/50D_vs_500D.tsv.gz	include	468186	34d573e52c8a8d19f1f62455b45baa32d88bc5217bb09134d23e9b6f07147f61	baseline tracked file	v1.4.0 public payload
+results/deseq2/50D_vs_50A.tsv.gz	include	472207	e1544bd9dfc2ef0200dc96fc91ad6e392edf211965414195d9d730292489ad0b	baseline tracked file	v1.4.0 public payload
+results/deseq2/dds.rds	include	28202175	f5852ca2ffb41df9d73598dcc9f74f3ad13b17e2c200a8444f86175ec78b830e	archived untracked reconstruction input	v1.4.0 public payload
+results/deseq2/deg_summary.tsv	include	393	38c22de199a9f1f3f072f7e93f43da4926bbdf4ce62651bd5ad2e839a2776bbe	baseline tracked file	v1.4.0 public payload
+results/deseq2/deseq2_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/deseq2/ma_500B_vs_500A.png	include	80804	3cabebfdc15b0414f34d9987a51aa14b2ea3e708c638300df3b50754be2d50c6	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_500C_vs_500A.png	include	99123	fa29ba7a07726fb07056a8cdcc69301b87e2ddaaaeae628faee6566fbb93cf74	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_500D_vs_500A.png	include	268223	85fda2e6546d9fcc4cfd018beb78aa91cdb3dd3875ec4460dd47cd6972514c07	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_50B_vs_50A.png	include	81118	dd4bb296bfcb28884a61112dee701c757379e5f53551c68a49159b8c3cda6acc	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_50C_vs_50A.png	include	97244	d5baaea58edc440a5e20b4dc98d90a855967bb1598bac8e6e54a76533de51912	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_50D_vs_500D.png	include	386161	5e305d13e88f2b22674bd08cd48bee94d2dad3b6715fa03f393640cd6f4755a8	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_50D_vs_50A.png	include	229649	628d56efd83dc6864cc13505175e1ebc6e8f3a1c15143ab03c736174f1c2dc36	baseline tracked file	v1.4.0 public payload
+results/deseq2/ma_response50_minus_response500.png	include	120297	f2d0a5dff7fe9374fd9acc408af092c893484de62183e9417f11824acd7d4927	baseline tracked file	v1.4.0 public payload
+results/deseq2/response50_minus_response500.tsv.gz	include	456403	3b7e37dbc36bf249472578b739ed9ad5aae4cbe9320dda123493fdd9f659cbfa	baseline tracked file	v1.4.0 public payload
+results/deseq2/sessionInfo.txt	include	1883	e0e222dc8c2cea484eb055eb919b358cca611579af90c7a33dac4f3670f86e43	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_500B_vs_500A.png	include	86122	b252ece9f52acfde3cb2357524922a8f176ed6007cefa74ec3910540a07495ff	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_500C_vs_500A.png	include	124139	fbe00391d65053b61e9aef684bcef0a1ff4cf491e86f046e0536cb3db11ec4a0	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_500D_vs_500A.png	include	235013	9f49fb4eb47362c335bfe86b210c0526436204eb46007629440c5f323ae314bf	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_50B_vs_50A.png	include	83743	526129070f4d869c4bf0e9e522fd1ca07b83e350359fe4bcfeba778e56407fc1	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_50C_vs_50A.png	include	110324	9a103369e4dabc06f6271e1efb410980f550ac2b88bd50610ef28928e583ce42	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_50D_vs_500D.png	include	237661	bf7ee1f519f7b87fb7f47e4d0ed8165477f4a365cfc5d4f3cbcb670cc8a3361d	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_50D_vs_50A.png	include	221650	5b4f38f554725b91ee37e1f3878ecb49e385223e20a6bb2065e17af0518b9fe8	baseline tracked file	v1.4.0 public payload
+results/deseq2/volcano_response50_minus_response500.png	include	126119	2e5e8e929c0faad44e21a2694e338f503954b534bc0e5e04718310b2f596f5c0	baseline tracked file	v1.4.0 public payload
+results/discordance/discordance_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/discordance/discordant_genes_50.tsv	include	145047	46c78aa39b0e90e37761d37599847b46a72aa514d93061554596853a55affe02	baseline tracked file	v1.4.0 public payload
+results/discordance/discordant_genes_500.tsv	include	334226	56291be8371e03f45719d414b9551d6f9a3fc496cc2a35765d58ed15737b032f	baseline tracked file	v1.4.0 public payload
+results/discordance/sample_signature_scores.tsv	include	1287	1013a58cf07adb192b5888a908d0dab1678ffad1889768d6c5f4da004db434b2	baseline tracked file	v1.4.0 public payload
+results/discordance/signature_map.png	include	183134	98b7c76af2ef2716c880b1a74bcba71f38c8cbb0ded311eef54817793861fb7b	baseline tracked file	v1.4.0 public payload
+results/dose_response/block_scores.tsv	include	1124	09b5f7d7a9409c3bb60101b899512efff64dc619f50a24b12b88c1af8af7902e	baseline tracked file	v1.4.0 public payload
+results/dose_response/dose_response.pdf	include	10970	255db4359e33400217990c0b5786443fd901cb3722f2eb43aa19552d6282c815	baseline tracked file	v1.4.0 public payload
+results/dose_response/gene_tests.tsv.gz	include	1134152	0a13d4dc29257a6c53cc3b7f3029c4825fde670ae9cda81319d07b9af20a8878	baseline tracked file	v1.4.0 public payload
+results/dose_response/member_block_effects.tsv	include	15577	34153aaa300e593b84e2768c2b5b46c2e77bbbc3f038b8a771a8ed6fde3b165a	baseline tracked file	v1.4.0 public payload
+results/dose_response/omit_one_gene.tsv	include	3286	11b9810eafec50d2a3194c5463ec828992f91bda808ca726a1e15eb6ffd85923	baseline tracked file	v1.4.0 public payload
+results/dose_response/pathway_doses.tsv	include	755	521566d72d37f4f677d1d96634045d5ab15c4d07078b97fb8296901e8dabe465	baseline tracked file	v1.4.0 public payload
+results/dose_response/sessionInfo.txt	include	3655	ed773ee058ddc7e56ff3acc38bd161d2610bedd9c20c35eb821e6488a2c9ac86	baseline tracked file	v1.4.0 public payload
+results/dose_sensitivity/pathway_stability.tsv	include	4401	ba39f8ad9e2de2896a0a22f27584872a9c9d0df91017f202b4f53fb0095dcf25	baseline tracked file	v1.4.0 public payload
+results/dose_sensitivity/sessionInfo.txt	include	3686	49948c6e68a63adb4b819f950f7f9044bf2c306196f1fb88c045b46ec9502782	baseline tracked file	v1.4.0 public payload
+results/enrichment/enrichment_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/enrichment/gsea_GO_500D_vs_500A.png	include	270406	f473534eb90276bae9a5c51683707167c2fef2fa32852fb226aa1fb450f9b610	baseline tracked file	v1.4.0 public payload
+results/enrichment/gsea_GO_500D_vs_500A.tsv	include	459948	f14e0e287fb209001cda34108560676144eb8c0226fb44547153d71daf112595	baseline tracked file	v1.4.0 public payload
+results/enrichment/gsea_GO_50D_vs_50A.png	include	275762	2a220854e4074c4cf73ceb33170916e61442e174be5d2feac55ab7948a61c45f	baseline tracked file	v1.4.0 public payload
+results/enrichment/gsea_GO_50D_vs_50A.tsv	include	482586	92b2e055bea94046f84a96544c2284392fbdeba6607155272d723b38219e20d3	baseline tracked file	v1.4.0 public payload
+results/enrichment/gsea_GO_response50_minus_response500.png	include	272838	c0e12023435aabe3f9817d5b4cbd6a99cc9eaa5223f4f3564e09550f3f6b67dc	baseline tracked file	v1.4.0 public payload
+results/enrichment/gsea_GO_response50_minus_response500.tsv	include	337726	4058abf894986d84dddd693b6464554f1902062b8490d308cbfd6585939454fa	baseline tracked file	v1.4.0 public payload
+results/enrichment/kegg_gsea_500D_vs_500A.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_gsea_50D_vs_50A.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_gsea_response50_minus_response500.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_ora_500D_vs_500A_down.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_ora_500D_vs_500A_up.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_ora_50D_vs_50A_down.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_ora_50D_vs_50A_up.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_ora_response50_minus_response500_down.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/kegg_ora_response50_minus_response500_up.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/enrichment/ora_GO_500D_vs_500A_down.tsv	include	68900	d53c77349d6457dcd2fdb5a89fb10b9c744f9fbfb255524e899313061f062e66	baseline tracked file	v1.4.0 public payload
+results/enrichment/ora_GO_500D_vs_500A_up.tsv	include	374234	07cb6a4f8e1c4e649da2b34db599bc3622812be4762498fdfdf7eeec1152dfb5	baseline tracked file	v1.4.0 public payload
+results/enrichment/ora_GO_50D_vs_50A_down.tsv	include	10728	b944b17c161d100ece2d686801fbcdef3c00e6b8bea90bf30b2dbdfea6bbba15	baseline tracked file	v1.4.0 public payload
+results/enrichment/ora_GO_50D_vs_50A_up.tsv	include	286242	ee69b03698262bba85e015d2d39bffc0b32a7c766276eb527b9ac1da03c06692	baseline tracked file	v1.4.0 public payload
+results/enrichment/ora_GO_overview.png	include	279998	4c91bef84abf3891be38fb2f1348a33a9c4b6b935a6552493945d77051806f2d	baseline tracked file	v1.4.0 public payload
+results/enrichment/ora_GO_response50_minus_response500_down.tsv	include	4226	cc9f3baa6ceeabc7f911052a7e24ea0f59e950866b913a00f7531868d61477d5	baseline tracked file	v1.4.0 public payload
+results/enrichment/ora_GO_response50_minus_response500_up.tsv	include	48938	de0244d25e657a9a3f25029e27e63e9f208525b95ac8828109a52abd68997507	baseline tracked file	v1.4.0 public payload
+results/explore/explore_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/explore/marker_group_means.tsv	include	1203	725e237adfa10207ce333bed788bfb3e4c33da5a5b5331872ac2f40448da4628	baseline tracked file	v1.4.0 public payload
+results/explore/pca_all_PC1_PC2.png	include	146625	43c1a1df9c69109aca3662afe0e7712c20b38a9bc56e96bd9acfef4f44159944	baseline tracked file	v1.4.0 public payload
+results/explore/pca_all_PC3_PC4.png	include	148878	a69213d78b4c2309ba60c0fe7e0ef832a75425d495bec3101cf22f32fce34e2c	baseline tracked file	v1.4.0 public payload
+results/explore/pca_all_scores.tsv	include	1530	1fe47b1461e48529f4acd7743074b54728a835386546eadde90048b7f54053fa	baseline tracked file	v1.4.0 public payload
+results/explore/pca_by_replicate_PC1_PC2.png	include	153079	ac32b1da69dee74f824534e724c5e9eb322b7683b48145e9527ddc042fb22629	baseline tracked file	v1.4.0 public payload
+results/explore/pca_by_replicate_PC2_PC3.png	include	161744	4ddb608ad37ae39b8b4f2bd2d14403db645c3cd780b3d731a3862e720a0481d1	baseline tracked file	v1.4.0 public payload
+results/explore/pca_controls.png	include	114733	57a43c67f0cecaa2f8e41ff691223a5a557f563e723224a44fb864266b140895	baseline tracked file	v1.4.0 public payload
+results/explore/replicates_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/explore/sample_distance_heatmap.png	include	266014	70a224f5dd91dadc8d954a53c34eba664b90968bb8d04e1180f6ad37bd3a881b	baseline tracked file	v1.4.0 public payload
+results/explore/sessionInfo.txt	include	1708	06ce86c8ed9b57cb82d4c57249976c94b822e21e2baf4f8eaeaa65d796b7551f	baseline tracked file	v1.4.0 public payload
+results/figures/fig1_pca.pdf	include	8785	e298a52864d7d2b477828b4b5e215a7148941b22d653438d1fd8382fd4b31738	baseline tracked file	v1.4.0 public payload
+results/figures/fig1_pca.png	include	205463	42d7911d40c9f6951576f416a68096cc0c87d3914fa99dd3ede8c759e5cec48f	baseline tracked file	v1.4.0 public payload
+results/figures/fig2_paired_design.pdf	include	5089	5f7103302a646916d2ad4c880766199fc113ef91b44d9496f9df849a7c1d2d44	baseline tracked file	v1.4.0 public payload
+results/figures/fig2_paired_design.png	include	136838	a65a649446fb5022675ee49cd9601502dbdbb3b13ffbb55b01278dd64068a13d	baseline tracked file	v1.4.0 public payload
+results/figures/fig3_volcano.pdf	include	1397931	ab893e02a3e5b7657961fc563d2a0b2542bb59a6f53d9f738bc48c1123f4641d	baseline tracked file	v1.4.0 public payload
+results/figures/fig3_volcano.png	include	623919	6f82673906562b36516580d5c6252a3944eecfbeae7adc3715ecd9c8c3ab0e31	baseline tracked file	v1.4.0 public payload
+results/figures/fig4_size_specificity.pdf	include	413723	d773064e65e7b98670e3a887d64801a0e9ec7222a979c5c1d50983ece509df4a	baseline tracked file	v1.4.0 public payload
+results/figures/fig4_size_specificity.png	include	396454	18402c3a8581a1235b1bbf96b8acce44e18829ab18c17d89624ba900f54ac2a7	baseline tracked file	v1.4.0 public payload
+results/figures/fig5_signatures.pdf	include	8632	9e39ffe3dc0fa7cac5f8dd9ac5ded3614a7ebe59d1b30ca016b7290945dff336	baseline tracked file	v1.4.0 public payload
+results/figures/fig5_signatures.png	include	182440	570bc9fbdfb02df5fa057715ea65780fd581e0e42273a688635e0a9a1a02d13d	baseline tracked file	v1.4.0 public payload
+results/figures/fig6_replicate_check.pdf	include	9769	72f10935462d79d06ddae4da17a26dfe454e7b3932d0eab3514e83c5959eb3fb	baseline tracked file	v1.4.0 public payload
+results/figures/fig6_replicate_check.png	include	186104	8f26b106b0cce33291f87c4d3095913d7572664284b54d61970068d53da2cca4	baseline tracked file	v1.4.0 public payload
+results/figures/fig7_dose_response.pdf	include	9078	d95f526244b20d0c267de2ec436c82ef216ddcca9cdafbc7cdf7e56aa87d4481	baseline tracked file	v1.4.0 public payload
+results/figures/fig7_dose_response.png	include	239805	db38104dc9bbb4862ded00d17f25e95bd442857a26453baa1857ca0b1f45f47e	baseline tracked file	v1.4.0 public payload
+results/followup/followup_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/followup/neurodegeneration_residual_500D_vs_500A.tsv	include	2794	17160d1f0b2808d3e0c8c92ba65a3f2a43cb831947d8950075e5aea03c135241	baseline tracked file	v1.4.0 public payload
+results/followup/neurodegeneration_residual_50D_vs_50A.tsv	include	2869	2c594429cba6a0b4a7d0795c3fc8915455fad26a8ce63e68a85139954fd4aa7d	baseline tracked file	v1.4.0 public payload
+results/followup/neurodegeneration_residual_response50_minus_response500.tsv	include	2857	abdcc8898c65a7374d21a407cab5e8bd73fc1596bbda604145c76731745ab483	baseline tracked file	v1.4.0 public payload
+results/followup/signature_genes_heatmap.png	include	228210	6f3cad5475bb1c665309b9333037a5958540c4fec6a507e7ac496598fa7eece6	baseline tracked file	v1.4.0 public payload
+results/followup/signature_gsea.tsv	include	533	084da383a38d5acaf358db0110c346bd01ef92914bcd765a435e9c6f3bbab636	baseline tracked file	v1.4.0 public payload
+results/followup/signature_scores_paired.png	include	434468	42286ebeb8900f243573a5a44d0a319d67043efc5ecc0f9eafb9a65e6ec5ceca	baseline tracked file	v1.4.0 public payload
+results/followup/signature_scores_per_sample.tsv	include	2427	bc5daea05ede8f4cf73e19b1f85b37c9919321e55da36c6702339c825f7cf2fe	baseline tracked file	v1.4.0 public payload
+results/interaction/interaction_genes.tsv.gz	include	2754226	7e6b5668128ad9f668a766c4c5a6756c5a5740a61e1fd250a6e65925424ff237	baseline tracked file	v1.4.0 public payload
+results/interaction/key_genes.tsv	include	5562	ab42820089d388bd9c0446a4148ddd383fa0999884dd7ab58d42524df8daa167	baseline tracked file	v1.4.0 public payload
+results/interaction/selected_interactions.pdf	include	6307	99e1635697b79d17f172db34538ee491ef36a93d8b71064d27b901627f94c51c	baseline tracked file	v1.4.0 public payload
+results/interaction/sensitivity.tsv	include	329	7230a9c8e9a1ab57b1aaabe42c8bbb4bd1493c97d6e89930f16f8155eecef9ed	baseline tracked file	v1.4.0 public payload
+results/interaction/sessionInfo.txt	include	3686	49948c6e68a63adb4b819f950f7f9044bf2c306196f1fb88c045b46ec9502782	baseline tracked file	v1.4.0 public payload
+results/interaction/set_members.tsv	include	2049	493a28aa731def07b371717e86bd4e12ca9b8910f7e96f0916df0ffee8e890b6	baseline tracked file	v1.4.0 public payload
+results/interaction/targeted_sets.tsv	include	2334	45d21b25db8d6f11df74c78d4f02d225c3de72912a83001144443a29aa425bd4	baseline tracked file	v1.4.0 public payload
+results/logs/R_sessionInfo.txt	include	3936	cdafdeb83be5784f6f07792511d509032ca493b1bb7054dc67d28dc0894ebe3a	baseline tracked file	v1.4.0 public payload
+results/logs/conda_environment.yml	include	2642	2546f882d4d7dc2f7f5c068d418db320a54f8ecafa3d1ec540c9322bedb5752d	baseline tracked file	v1.4.0 public payload
+results/logs/step_06.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_07.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_07b.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_08.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_09.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_10.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_11.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_12.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_13.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_14.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_15.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_16.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_17.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_18.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_19.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_20.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_22.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/logs/step_23.log	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/marker_sensitivity/external_gsea.tsv	include	2321	8de1fdc90007290958e65fd9ecc42b7bbe264dfa62300ccb861316329ad87511	baseline tracked file	v1.4.0 public payload
+results/marker_sensitivity/sessionInfo.txt	include	3655	ed773ee058ddc7e56ff3acc38bd161d2610bedd9c20c35eb821e6488a2c9ac86	baseline tracked file	v1.4.0 public payload
+results/qc/fastp/SRR28006120.json	include	102949	93a69f4c113f73d782e014e3ce50446b841cd439d48f8025a172dec63d6e69f7	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006121.json	include	106218	8822a3a3d2c29e8827321bcec0b77f6ee7187a1517bc204a5071e52575c1af9a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006122.json	include	104701	f622d0c48f2378a4ae19f947c9009f9f11b7e030c6a499c29e0eb052a2d849dc	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006123.json	include	100699	428194d0e339db1c06c911e830ac1d94f9b0924b465b4b9079150c0b1f10a16a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006124.json	include	105171	3a39ef73f9661013dfd5d0357d6749db81075ad9f7e8b8c01acc4b8ab62ea5e5	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006125.json	include	101318	b1db3835abead9fc27731aa4b5543a8a64b1ad73709ef94d9d36a3aef8c3fe3c	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006126.json	include	102820	e0d11e388fa5d847283ebd5cf8a37f71b01d734ee4349ea35efb1ddcf0123943	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006127.json	include	104342	667ec08410982092b6a3f7f6d5a5566bfa06245a776a7956c64e5694ceaaa382	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006128.json	include	104458	f72a9597a6d65b62232afbed7ae774bfd779015815694a62cb6f842317ebdd16	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006129.json	include	101767	950285d06e40c7af59127f3cd7ae4cb47b6ce156e1379f180c2521b75a58f8fa	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006130.json	include	104157	04ea3202ff8d38213d9300ea257ab61acd17a67283bdcfebd2cd12b3ac4efaf8	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006131.json	include	108169	45589ebec21cea61543e78deaf41180fb634063d36736a429d268ce07747f7e7	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006132.json	include	104334	3ee873bda1b16b0e4ec124b98d26450fa4f64a2f023f99439a7fe2ea35c9c933	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006133.json	include	100680	07a73d43c570302ad0b4f5d714eac5c286057ccecb0575c21f19d4f2d1f2c1e5	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006134.json	include	104383	31f7b642415b18a6565cc33fd8f5989d6c1391157b4cecc271f0810f1bc23c9f	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006135.json	include	110441	911d7c3be42bc2e1259e4ca6a7eca6837577413f1349727a0570264ff3c8f0d9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006136.json	include	101668	9794273b36c81779711ba6d3f5f0b7d46632903d18d554fbd6a46651a4f9703e	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006137.json	include	100046	612a0985f5f27e327c46630066d02a68afeff7acef123f7416fbbcc446605432	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006138.json	include	110310	bfdb91464fb0cbe1e5d796248357d5b0e9727bef7a0f3f5bce6a04f4baaf9595	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006139.json	include	108592	8ab795af948bee6fae55e78e7d29980ac1213e836a7d3d76c96dc09ac56aca22	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006140.json	include	102044	99020ec7728a117fca7329f0be69cac8124fe8e1a28b212c2513e1de64376ac2	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006141.json	include	103382	65fb9a477246e12f6a76e82b8d7b3d908c5d671a6e25080eb693a2190cdb4cd8	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006142.json	include	103781	2b2b66f8c19415385e64bc51b8f427f03349010e3ed8f14e07255b61635f2b65	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006143.json	include	110492	63f82722a7e98ea1f9dc4f4cc6fea0169b3bfd7a99b6dbaff0468c700471d23f	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006144.json	include	107829	0ce2ee3a43277f61fb0e0c582bc9c7700f59f508716aea1fd1e98edb3d509af9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006145.json	include	101218	17e4b85182ef86bbb4fc0e56728f56f55a024236ff9f72bcad27ceef621f2b24	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006146.json	include	104103	8698e62b9f322298746301fe0b5f66d75bc27b9a078b31263c47fae7143f1de1	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006147.json	include	104134	5cf2d1ed47a9ad8d2940cb97c784d5694048dbc42fa592c5f7940077f10c233e	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006148.json	include	106616	e7912f664363401fa031df9230c94e858c022ae975b61cc3d621d0f5ae50cd92	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006149.json	include	100521	13dc00dbdc8a75510216346f63c4a17961eb595d3363636f5943ef4ca9dfe09e	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006150.json	include	103305	eb96192d36405254b1df3c7da8f1264fb3349cb08e8d1627bdb04717808a75c7	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/fastp/SRR28006151.json	include	103570	aff03249f8f614d8b9813d81484f0243158cd8aa68be1ef62e44718c2c9d684e	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/qc/multiqc/multiqc_report.html	regenerate			See reproducibility_instructions.md or redistribution_notes.md	Regenerate when desired with scripts/04_qc.sh; path-bearing report excluded
+results/reproducibility/README.md	include	4304	23fbf2bca84133c727c144a72dd908b52792d66c96cd56dba42f4b40f1cb6d3f	baseline tracked file	v1.4.0 public payload
+results/reproducibility/kegg_2026-11-16/kegg_gsea_500D_vs_500A.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_gsea_50D_vs_50A.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_gsea_response50_minus_response500.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_ora_500D_vs_500A_down.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_ora_500D_vs_500A_up.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_ora_50D_vs_50A_down.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_ora_50D_vs_50A_up.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_ora_response50_minus_response500_down.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/kegg_2026-11-16/kegg_ora_response50_minus_response500_up.tsv	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Third-party annotation; retrieval terms and database drift apply
+results/reproducibility/manuscript_evidence_audit.md	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/reproducibility/pathway_comparison.tsv	include	2673	e32dc41e35ab85d898070ffac7a8082122fb54e3e9c7befcb7002ea06fc4a60d	baseline tracked file	v1.4.0 public payload
+results/reproducibility/table_comparison.tsv	include	4305	11372f2f1148cb8d91f80d8cfaf23c66d23fcd36bf84efc2f5b812d9cef746b9	baseline tracked file	v1.4.0 public payload
+results/robustness/filter_sensitivity.tsv	include	1038	5be1f5be9f2197d5cf6b95f7669a5a61fc81331929d0c42dadd2fea62dc3bc75	baseline tracked file	v1.4.0 public payload
+results/robustness/key_genes_paired.png	include	614091	d3b04bcfa53c0e53b39bb7e67b12ac859ea9badaac8ce743cdeaf6fcc0ef0a10	baseline tracked file	v1.4.0 public payload
+results/robustness/leave_one_replicate_out.tsv	include	2075	f86aebbfbf9d6570798de036928584c3c51c6983102d16cee1a0501a917de594	baseline tracked file	v1.4.0 public payload
+results/robustness/per_replicate_dose100_log2FC.tsv	include	854	c71d342b87c424353dd292aa27703b9e21bbbce32a3cb8f704d071f84bc54903	baseline tracked file	v1.4.0 public payload
+results/robustness/robustness_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/salmon/SRR28006120/aux_info/meta_info.json	include	2178	a7d01fc1d0075e2db122f4f6c8825c8839aee182c9d90bc5b36a5d34c2bc29d1	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006120/cmd_info.json	include	298	11d1ed4386360020fdbdb963a1ae78e300f79cb0bff77aaf8ee69bb880c66592	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006120/lib_format_counts.json	include	629	8471ac3842894f12b92da16a5fd74f60d62ff77aaecc0b63d302df0a188d8023	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006120/quant.sf	include	4739570	1a07ccee5d707043a22fe4da988233e40fb6aaf8ce4ade449e3e9c5f7be312b5	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006121/aux_info/meta_info.json	include	2172	721e1306c43bfa6fc940d004312f04140c18a7e5bff9e7e65e55381c97e96943	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006121/cmd_info.json	include	298	9ba467f552337b45106bf4f4a22b2cc88de28c7bade08d1c2376244c5e276027	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006121/lib_format_counts.json	include	627	cea6be407c65bfac2d2dd9a8c5441bcee949378f8c7be18c49b902fad033a87b	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006121/quant.sf	include	4735199	d9cf8e79e3f9cc298a8e6d7e77f617b994b5932a0ca18668aad760589496364e	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006122/aux_info/meta_info.json	include	2175	b086a71731d79c553708a440b332634063abf618de916dcfe7fbcff28be2bf62	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006122/cmd_info.json	include	298	c3fcf15279d31f32dfeef9050e4395613e46299699354a4aa7efdf704afe28f5	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006122/lib_format_counts.json	include	628	0e22e25bcdea27e4a335ca77383b86c88f07c51e9ed9db2aa87c59538ffef423	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006122/quant.sf	include	4736682	157f9fb2a600744002d789a38f9e7d74b1ed81b7d5af433a0aea4aa6d6f1ea90	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006123/aux_info/meta_info.json	include	2175	60759c27c488a65ae62e24591cb19be3fd4229e87eb7e00068b1c9a3e2a79164	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006123/cmd_info.json	include	298	cabf0416506fccaf6b4aeba2684bebb56939d2e0d06764afe57924a4b1edd6ee	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006123/lib_format_counts.json	include	628	f2c815c376ee223358838dddbf2df551804a5c9e08d01e08bdb3559d2c1c55dc	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006123/quant.sf	include	4737226	6241c1236d974c82571136089f82b2d094266db8c97ba5d6376c8833827f1e74	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006124/aux_info/meta_info.json	include	2178	457cd44670ab6503f07a789011e086d34e6c6d0d46e2ea80608d97f83776ed63	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006124/cmd_info.json	include	298	3e522844a9cf0fd1365daf8bfae0d704e48ec9e6ca41b43a8172b0bab34a3575	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006124/lib_format_counts.json	include	629	0473264b5a5a2b9c7e9fc478c513271593fb9eb8cb1caaab95dd8c9f524d8379	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006124/quant.sf	include	4740143	1a8e1892ef61b24cca3138cd35e26961f669fc786f9ed0d2dcb09650e49883de	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006125/aux_info/meta_info.json	include	2171	25676e6390976eab35dd64717c96f07c2184b1b8a21f7433c2546f0b7c89623b	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006125/cmd_info.json	include	298	b238d94653063e5b51db1a7a5e078aed520189bfe4f3e3a2e2d478eeb85b8199	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006125/lib_format_counts.json	include	626	824ffc14179e30614a245348ed3615be0d8efae47e9d3ec9ca2f5afc7cfad539	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006125/quant.sf	include	4734654	22d9938efc8fff5cbb3dfb78f0f7bfd0edf5951435f6c298609865e5309847b5	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006126/aux_info/meta_info.json	include	2173	54392eda54b3d3ac235e68d3084f2bff7ff8da0ff04e17a2d886c3ac0ab7b39a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006126/cmd_info.json	include	298	55e9ed46f4ad0d698ef9bd5652dbcca2191f598d52db54e6c1e54d25d6164b37	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006126/lib_format_counts.json	include	628	94caf32c5e5d4cb9e70fdb0425d35bf90e4603e1d3283783648be058fbbaaa39	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006126/quant.sf	include	4737196	c82b47cb27a09579763f22d64eba9ae07d2a187c61f464a14f3dc2710dbe5eb7	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006127/aux_info/meta_info.json	include	2173	89cbd66cc1130bde0a17d36909810cd770c49683a630be812c3928ac62d33527	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006127/cmd_info.json	include	298	fdf39237fefcd2b7a4d11128dc1839d71b092849948207375e637730addaa527	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006127/lib_format_counts.json	include	624	914eec9e7382559dc96fa4294609e205f5c7d7aa0c96b21666777b2fdee2bbde	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006127/quant.sf	include	4733255	be1371db45fdb09263b6e493159fc782695cbbb9ecde1f9fe8bb7837329b1ea5	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006128/aux_info/meta_info.json	include	2171	e7120e4f3decaa529fe7c0c5b00e3d067d567881c26d69e3e4cc5647ce44fe5c	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006128/cmd_info.json	include	298	eae88cf4617e64b5aeb24194141efc4b50ab4f4dc29e3cdb94a142256b2afb12	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006128/lib_format_counts.json	include	628	64186ab0db90aa10d5b6014058cce2a384784ae1b67059ad3dd128bd47981a8a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006128/quant.sf	include	4737348	f1b96f0aa0bbd6370978e748513fde7acd1dfedd1d421dcad6b593e98869ddcc	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006129/aux_info/meta_info.json	include	2173	45d3933f732d25391ea75db439f014c120189004bab8274e591add34483b2d71	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006129/cmd_info.json	include	298	6279b00a513511842d016e8371550ff8acc267527335784e35ef2087f3a0d9c4	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006129/lib_format_counts.json	include	626	33727f3582c0dad8e58a82ad7f1ee251f41f5b87789650c3d8a00bc25a366cd0	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006129/quant.sf	include	4735542	3a383d38c878ff9babb151932059cf5caf6ad2333b0d1a0af701c0651f1999b2	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006130/aux_info/meta_info.json	include	2180	d0ac6bba90bb99d63138c0266e3c53d5a41bc1770163e7b1ffab8a8f7523f819	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006130/cmd_info.json	include	298	2a341b3e028b327076cfada0422de0794afe429cab2c00352d38f88e325db8c6	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006130/lib_format_counts.json	include	627	5e574029f5967c40d0c5d35afbd47f439d8118987d1817a4c6f7011687d87163	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006130/quant.sf	include	4736988	90deea612fc8f13d22250bbfa0ea0340d2089a559b2a92bf32da3f9ed67185c5	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006131/aux_info/meta_info.json	include	2172	5f403382b0075508eea5968498af64123c103d85f10fec53eaa8ffac4deafb47	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006131/cmd_info.json	include	298	3022bbf66305f97e819654ca44468d089e85f770c2c768a41fe159d2e96e042f	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006131/lib_format_counts.json	include	628	25d6c19db5151637368ecbaa4d624c1ceb76345839368c9420d7487895fa80c9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006131/quant.sf	include	4736010	3e8e09828d6128c70c3a132cce28da8aeeb1329eb31af112bc1477b27c62631e	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006132/aux_info/meta_info.json	include	2174	c6d54ce6bd37e79ae9609e13baabd84748dfe8f316e3313f0b8f09d4f84f7739	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006132/cmd_info.json	include	298	1bc9b263a5ecd85877f860374dd9cde8c3a03a65d5bec98feb37d459c24b2f21	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006132/lib_format_counts.json	include	628	c183ea1732be0aaf9fe26b62ae542bdc06994b91c3e599c36164c608ab9e5693	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006132/quant.sf	include	4738371	9b669fc1f58cb3652b8efee06d2f5547a6c3925263439748ae6110efca2b7c0f	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006133/aux_info/meta_info.json	include	2175	2ba01d53f6ae81c0970d2e99a215a2282b5780c9044ec872ec9ae6fb30c9fe25	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006133/cmd_info.json	include	298	84509b2503f94e30484c7554fb3a5f2567144db2b2548ce121e5d4ea1826ddd2	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006133/lib_format_counts.json	include	629	107a6d851e1fd179971ad512e40f61ea3e4be81b58fa40de42075a766f0fe5e7	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006133/quant.sf	include	4738593	a1d60237bddb47607320eaf83e9987ed789524058ccd8210f400bc87d4089ca1	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006134/aux_info/meta_info.json	include	2173	fff797e16fc8c7f8e99f9fc9d8f81fdc635de44422bf7418902cf3905c0178f9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006134/cmd_info.json	include	298	00a6d48087f7a1a2730a3fb039ebb97bc0e6fa1a375920cc716d7b74fc698b18	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006134/lib_format_counts.json	include	627	27c65afebc9331894e5604e519a4af7f9c2edc0e8dedbc7ec61286d9b0d5488d	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006134/quant.sf	include	4737280	3432fcfd5acb15245330ce37dc8554c071f15c005e2d90c37377e0e19d8f724b	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006135/aux_info/meta_info.json	include	2173	fd316e70c10c23ab30d94b5e470c91939180a8f476c4292e623f44ed34550f7a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006135/cmd_info.json	include	298	8d05e360cd4159ffe62252153c77b7fbfe783081b71ae99938879cb879bbc522	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006135/lib_format_counts.json	include	628	93d2cdb55362b457766c372276086fb2dba45c8aa5d64f6b694348757044b87b	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006135/quant.sf	include	4736127	8e566ad844cd452301780a11bae4cf85ebace752121fd5d69ce96b1ab3887fcc	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006136/aux_info/meta_info.json	include	2172	8aa69e377d4b2be2cd53c70462b496533cbb920b3e9009dfa5abd27d0d113cd8	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006136/cmd_info.json	include	298	7ca25b485b87a80805a1d3eeed099963cc7c2b7ae0d2f5f4c7f0bb54d354ae27	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006136/lib_format_counts.json	include	628	5a346c383e707c0fcc329e31ed2ca1110c0aa57d1f104ac23ac23527703202e9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006136/quant.sf	include	4738025	438d561bd0c97f18d404877ef9e2dea7a411889dfc5dbbc96e8055c98e13b450	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006137/aux_info/meta_info.json	include	2171	20031e6e07c808dce4c6b7adb0b339d044b0e47aa3c472e1ca6747ff2582be7d	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006137/cmd_info.json	include	298	5dff738a7fe90d81cf679b6f0cad4e31bdfa021f6ad7530d4023b46b3f208739	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006137/lib_format_counts.json	include	623	2eb69e510709ead8c7d6b87bebe36a4fc434c9b1515108a07de77e168b9d15f4	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006137/quant.sf	include	4732583	7db4bb6482885901fecd968499a0e58bacf0b4a8b8a5a6d61d07b06340fe954c	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006138/aux_info/meta_info.json	include	2179	83b38b56a7b643237d67a5328bb7adf7360658f57195ebc3d4566e6b81139aa9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006138/cmd_info.json	include	298	1078dbc2c1a7af993d417f422aa477cde61aa6082667a633687d53c006b3fa36	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006138/lib_format_counts.json	include	628	cb0adee3fe22ac3e4c15ce1a0d06edd6bddfa9c24b21354be503a3c519c140ee	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006138/quant.sf	include	4734566	3c3193953bc75805fb4b6a2c767839f3ddf15ab4857c2f271ede2acf3efed565	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006139/aux_info/meta_info.json	include	2173	35a77579229665efe9b8f975b155bcdc9b521b6e7bf6e2dfa9f660a442715a73	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006139/cmd_info.json	include	298	c59cc4c18750746ef0da163afce7055504e72868dc3a40a612e541dc6007615a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006139/lib_format_counts.json	include	628	8ea57a79d75ee606e65bab6d3b24b5c5f7d944bab69a868d502c0a80eee55a36	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006139/quant.sf	include	4734783	fe7fc436248c538ce9777bb1e8c10d72f22b6a8287c28c7979abe4e305bc92ba	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006140/aux_info/meta_info.json	include	2177	577292726b563dc4f2255b68530d96810eea9de32f27429ead47a7c5dda99f58	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006140/cmd_info.json	include	298	4b166cd032af19699d7672f297d0f2ecddbaaf3b3786693db0aad4f42d1c4823	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006140/lib_format_counts.json	include	622	a23258b8132748871988454ca90272a3ec7db9a0761f9949ccea3f1d2829cbe2	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006140/quant.sf	include	4731878	7289ed595c0a859b2531f716c66995072eba7be336ccd0d9de71e2aacb0133ff	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006141/aux_info/meta_info.json	include	2174	fafb78640275f58f6b5067ba3335c01aa138b22f3c997f240cfdc9ad0880cad9	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006141/cmd_info.json	include	298	724ee36d057e004652c55a8c83186115938b283ec730f0a8d3093eaf873cf743	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006141/lib_format_counts.json	include	627	bd0074ec4bea650ed922323252c7c7e1889f516ae061d739b8c232d7196f6814	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006141/quant.sf	include	4734943	eab443390da484785bfe3870473a29b213279a478537c0e5f93229ade17f736f	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006142/aux_info/meta_info.json	include	2172	91bed3b2160d8d5c849a58970692c7e6eb1c4f78e9d39c61940744f7abc7938a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006142/cmd_info.json	include	298	d5ca5c12bd9fcd9895687ea4bf94eb3359b9bce308d4353373ada459a723f653	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006142/lib_format_counts.json	include	627	124c1484a0cb0bbf66599e69f09c4067990efacdee23fb54ca00423f41cc9e74	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006142/quant.sf	include	4736125	0acf5522d6ce0da5632db7ddd190535840867fef66c4c0a57c65be5fe548d2a4	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006143/aux_info/meta_info.json	include	2175	4c66279d1a7a6e184c0d144eaacc44c14c7ee9332e0993c8fd271e27ebb7c9de	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006143/cmd_info.json	include	298	a1d9ece2d4ee8bb972137382432bbcfb5137f92709652f441ed33879c97384ce	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006143/lib_format_counts.json	include	626	a1964062079c156576d181815c207a5e123eb1e5960c13392b1174cef07e8b18	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006143/quant.sf	include	4737187	09bd47d74f878dfa61d417481c3c7ada121c91ef98b2562954a9ccb27eaf853a	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006144/aux_info/meta_info.json	include	2174	ebd86a6cfc41af69652b7e3c09ce336c467bbfab9b800e73323e9e4fa950af04	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006144/cmd_info.json	include	298	fe46d7edb254e845552df1dc167a5ad3be51eb68ec459d2cfd52910ec576ce2e	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006144/lib_format_counts.json	include	626	bab0e7a675504f4c74cd998b119c7ecf10a2ded7d055f908640dc41a79f517db	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006144/quant.sf	include	4735297	2e7fcf14af67456248900b35ce3b841a41457301d25a5bfbba544e143ca124f1	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006145/aux_info/meta_info.json	include	2174	50ac0d766d7baeac30f7305fbef727b83210298323a7afb72d0a40465dbfa886	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006145/cmd_info.json	include	298	58245f0dd0c2018cf1f176fcca1ac22aa7f02ca709f816abbedec08f329528d0	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006145/lib_format_counts.json	include	628	a5d07cb0d2cd6382abe781c15b165b82133fe3c9c5a2a5fe66932aabb44b9614	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006145/quant.sf	include	4737429	d20036522c76d0f4940f431b66e146ce69c9dc4876f733bc7c8ec7af6e398b41	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006146/aux_info/meta_info.json	include	2174	095ed3dea889854cb16a7f6c8c11717f3fc5ca74afa0443f271545dc04aa16ef	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006146/cmd_info.json	include	298	26233b8cdff30dc711b447159ca3c113b4d0946b4c1906ca69158b6edfe829a7	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006146/lib_format_counts.json	include	627	d9e8be37712edd22df652c66c3ab124a929424f28ad0e4f70f28899adec3d052	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006146/quant.sf	include	4736968	7656b64fb8090b37d9d76301abe06bfd93f6244a1b2e80aa07dc843f71190c53	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006147/aux_info/meta_info.json	include	2175	686134473cd54e40452bfa2365b91bd0be789dd1d8c79ea02ab022c1eaf0c48d	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006147/cmd_info.json	include	298	051b69fee4353d4dfd7bcdfbc86870d071d30d3727457cd17e8f667b79285559	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006147/lib_format_counts.json	include	628	47587aa6bdcf5635c46d5a0390cfc45192cfab93d4d0eece070df67a83e83cd7	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006147/quant.sf	include	4735231	8db9a5f6c2cf1f8b32c36f0c7e3b30cd5f8c4ab842c5569ce953f44f232cca28	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006148/aux_info/meta_info.json	include	2174	4cc4bd69f31d5417f15787b2e65842740fdd1059c75a8d295ea7e75333d977c4	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006148/cmd_info.json	include	298	f7d59fb1c41636466361d8867b6bf5960c8cff2738e8c472148d100a58f4a490	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006148/lib_format_counts.json	include	627	01ab9544be3d31b0c53c97a66d4756f3e4b8d5c651e1aaad7a1d091f47004def	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006148/quant.sf	include	4737897	7a8a786037191dda9a9850633a1d863c652bc987e444c38ab3c73440013776ec	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006149/aux_info/meta_info.json	include	2179	abfc8afa82b1cd5b8ba02a6dc7268ffc3cdd0530b4417efa1dc09bbcb4968049	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006149/cmd_info.json	include	298	5b650cbb832027d686152dc01bbe9a1438e86ce081bcab88e34267b28211df7b	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006149/lib_format_counts.json	include	627	96810761086e22a86c8a28134763e7c4f745dffc01e41d9196a4879b3f653f4a	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006149/quant.sf	include	4736865	0e6360b98e36b43494a16b6dcf854c5e9a69a421539af2391e2648c258ec999e	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006150/aux_info/meta_info.json	include	2173	2517f56fd427ad23755c5a5db50770834a3275628db17fea723ce1abcb790ca5	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006150/cmd_info.json	include	298	fcf8f556f320931f7ea62e16cdfaadf17ffffbc0909181d5d5392128727cbb68	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006150/lib_format_counts.json	include	629	0ce7ec91731b1069296fbf6b1598354dd9db9fd0545832a7db453ec9e7daa05d	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006150/quant.sf	include	4736138	e963225634b1c502fc9b0f40aa05c98e6f37ac3812d4c4a71d08fffdec7bedd6	author-derived Salmon output	v1.4.0 public payload
+results/salmon/SRR28006151/aux_info/meta_info.json	include	2179	ae8bf918a626097717f5c031f5f2b02b985c783cccbfaa3a1a5f02cf08cd07ca	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006151/cmd_info.json	include	298	f77f6e7906dd07e0343206884404515fb47e0b030ec86ea06eddd5190c92b084	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006151/lib_format_counts.json	include	627	96f2826d6b538473e6475d61fb72eb170b9acda7f76982de0465ce0bf26942ec	Original accession-indexed pipeline QC product	v1.4.0 public payload
+results/salmon/SRR28006151/quant.sf	include	4735185	e447c602213380e94c4079da91996cc6f5c920a5c4976ea885f1f638d36ea50a	author-derived Salmon output	v1.4.0 public payload
+results/salmon/salmon_summary.tsv	include	2314	47e15bb1cc349e404f11f4a99ff841cb3f05684afc299d1b6373a0174a0c0e29	baseline tracked file	v1.4.0 public payload
+results/sample_complement/README.md	include	2739	579d7d8cd805349a113f37d790ee56eac58b464336566be28cf9fbb184c0b857	baseline tracked file	v1.4.0 public payload
+results/sample_complement/block_estimates.tsv	include	362	91935da9239a9b8ac1c74ecf08c52f6fa59b465b2e06018f08dd7078aafedc60	baseline tracked file	v1.4.0 public payload
+results/sample_complement/library_scores.tsv	include	3072	231fe8544b0b05c76684838a2161ea55799080e5bb1185b83b87e289d7d44fd9	baseline tracked file	v1.4.0 public payload
+results/sample_complement/match_membership.tsv	include	574365	560ead39dfbdf2367001356dca96560683597f329a9c719b47541beb32124735	baseline tracked file	v1.4.0 public payload
+results/sample_complement/model_estimates.tsv	include	914	15756557f71126c815efaa95a567c3888d484b6bbed2d8fce1abd509c70c4ad6	baseline tracked file	v1.4.0 public payload
+results/sample_complement/sessionInfo.txt	include	1660	beda0f85141f4b6420fa999d4a27985945b16858eeb36ec2dade57f47e801e45	baseline tracked file	v1.4.0 public payload
+results/tximport/gene_annotation.tsv	include	1830823	164f3cef600af59b56e6d3a60f3e8523a2610b4f5aec01ae94d166645e0478b9	baseline tracked file	v1.4.0 public payload
+results/tximport/gene_counts.csv.gz	include	1223347	8671618a1245a34e67751f2bbce0f8e72d7fa31f73317f407653bde9fc8c767a	baseline tracked file	v1.4.0 public payload
+results/tximport/sessionInfo.txt	include	652	17af7ccee5fe8005b2e4784296dbf4684191b7d6aa9f0056fc47d9bc2956d205	baseline tracked file	v1.4.0 public payload
+results/tximport/txi.rds	include	16234378	68a804c1cdb26aa791cfc95d3032f2b34e7ea012dfe9cb19edbc0fcdff1cb933	archived untracked reconstruction input	v1.4.0 public payload
+results/tximport/tximport_checks.txt	include	3520	8e38d6fae9c30a587961289bae0bc1170cbfafa42ba551b979b28362346a79b7	baseline tracked file	v1.4.0 public payload
+results/validation/fc_scatter_500D_vs_500A.png	include	189382	393508e651d515f09da90b348b09ad940b4de979c0c0426604ad9e603b59d040	baseline tracked file	v1.4.0 public payload
+results/validation/fc_scatter_50D_vs_50A.png	include	178600	88a94ac8acefe9be5fb7ba71762ab738d21a514f444e585ba918c0f3d4f50ea8	baseline tracked file	v1.4.0 public payload
+results/validation/key_genes_dose100.tsv	include	2664	b6ebf930761bdc7f97d5f0b2472e49f0a078bf83cc7932c7fa91ffd8c79f5058	baseline tracked file	v1.4.0 public payload
+results/validation/validation_log.txt	exclude			Earlier Git tree, see provenance/revision_identity.tsv	Superseded baseline artifact or nonessential process output
+results/validation/validation_summary.tsv	include	634	d4ace4689b5df8ee1001d0dd96e7882977dc7f583e941ac3ae118e61e17fe2e5	baseline tracked file	v1.4.0 public payload
+samples.csv	include	1420	6984cbb2386acaf91806c08fb26537f10059c9c9c89ae5200ba4cdc0b1271816	baseline tracked file	v1.4.0 public payload
+scripts/00_setup_check.sh	include	797	60ae28c8ade75e83925d07d53c044863f9b7cdb4ed5ae8988194e2e0554c9595	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/01_download.sh	include	250	93214c0a03e0aea137981e519e7226ddace053213b9c0c412530d0e7cd35febd	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/02_reference.sh	include	654	ab6e5e2934ca20bd340fbfe1f55355d840b15d02967f4386c0fad7ac023ffc63	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/03_salmon_index.sh	include	1479	be1969ed089f0de94245403d6590aaa6883349cddbaafb90c02e01f13e114414	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/04_qc.sh	include	1680	82008372527e875cca605e99562142298a225333f4b3d3f3b4197d247f9482b8	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/05_salmon_quant.sh	include	3477	93ec2d5af5c1389699fab8ccb5acb57cbc7b440e8a018e83e53d8574bffb6575	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/06_tximport.R	include	6435	8cf1899358f46fd4f0932ef536bddcf7947a28371d64ff16d53f4aa49d78302e	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/07_explore.R	include	8288	8942b8a1639e18470048128d783b599a17aa0df96fcf02861e32424b5a3e2c4c	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/07b_replicates.R	include	4744	c0d0fc7d77e2454829b9b6f48ed8e2cf3f86b0dafc50f3ea13428f9ba74cd858	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/08_deseq2.R	include	8328	5920fa8a880b314f289297da52c920916a5c2729315d11cc01e0511cbea04f5a	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/09_validate.R	include	7253	d617ad36db89a26a9bc3f3a54cf696e3ffb1bf8917e29583982980fc620a3659	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/10_robustness.R	include	8395	8cf4a43cfd0bd459c6d95ae41bfd968536105a0e66fb9e2c6e66c3d20199e30a	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/11_discordance.R	include	10775	3233311d0138f0838d05ca23758c91ea802bc405b1968e00b2c27d65dc8e3814	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/12_authors_model.R	include	6475	5543a5eb24188a03527abf1ab946446279c23a9a023ae8b08c78180fa6590028	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/13_enrichment.R	include	11444	11c94ed1218ae78f53057ea0c5b0cec613cd5004469c9d79de1d95f63fab7136	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/14_followup.R	include	14125	ff803e8d18dbab2f67cd97bc91ae1a1e1214cea885ad3f9dbf99ec66df87fcd8	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/15_confidence.R	include	7517	706988b699762976f56ff0cd8530c7c76072a916e277dad1e8f0a1921f96580b	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/16_figures.R	include	10898	e0d6224a36db0a4abb9c45160757cd22e2fe26f6072910875294c70f1aed45c0	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/17_interaction_robustness.R	include	6654	974bc11985d7846bdf89314a098d5828323f40ff1715d8fa7ddcbc9ec186512f	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/18_dose_response.R	include	5144	50e7f8689c10db5c80e7daa11c30455724f710a7a36bbcdf5c04e03002465ada	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/19_dose_sensitivity.R	include	3273	5338abb509e3d8a48b0238fe69edeacf132fb95860c8859bcdb52ee7787d0e3b	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/20_manuscript_figure.R	include	1893	3c49b06313ac0d34501163f2684d21856f2627a5bbf7b7e45d66f97e8f65812f	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/21_block_validation.sh	include	285	85a53e527555e906a4862728f3761c976a2d09eae0942f15ba6470eabe325330	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/22_amplitude_matched_sets.R	include	6124	564ef8401cccf4b747c3e284549f0d6c15974140797a4553f41266f1b1267e39	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/23_external_marker_sets.R	include	1548	4488b518563ebc7805475e526d6e350eff6caac686634245d85687b3de751b18	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/24_sample_complement.R	include	4175	34e1d47f4f4d05629dcce45f5aad99626f25de0d40860914ec796da6ccef81e8	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/biosample_map.py	include	1595	5e9c61426031f57a31c46e4b7b40382def0d550b177cfdfca8478bbe37e55146	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/block_control.R	include	1907	473882e7843635566f7c40e6c793512be082fe3006338c849d934f8ae142c291	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/build_manuscript.sh	include	1409	f270a9051963ff064867b9cf526c6322cbef93aab8170fe8742aa0afe6047a68	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/compare_counts.R	include	2261	1b0c9fd7920263811b419ce7e61021fa322e8f8b875bbe6efaea73b6cdbcb4ce	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/compare_replays.py	include	4415	8a43fe1b80b08aa7c383c2cdc33f7e35f3c4f1a96af2af7a95cb2bbc5f423bb7	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/download_reads.py	include	1434	d07c3ee23f293c7ddfb2109e80a747093a4dc386c42fecfd25aa92e4a59363b7	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/fetch_inputs.py	include	3593	077c7d3f38d57beedc6cd5347ff704cf85a6f0d4d6b1f1c5de48f93b052403bc	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/format_manuscript.py	include	5971	c8e89f4a8140095113602b40408f2b6a36f88bee6b1ca75e6898ec2135db037e	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/make_metadata_subset.py	include	2917	782751b26c6ec8b065ece44e88d910dd5b7547485a69fce9ca51640df4ee14a1	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/replay_investigations.sh	include	1070	4093071a79dc1e5367025b7ed5443fff7a219e56b6a152b0a6df35aaeb9498a8	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/review_amplitude_descriptives.R	include	1032	1ccebf7815452fde1568c8e77bf8cb7606aa9aa7e6947a840bede79081470c93	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/run_all.sh	include	4353	ed8b7ceb7b1c1200d2da6bb494e84e94c1096b4acb2aa0c4fe3718bef09cfa45	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/summarize_permutations.py	include	1540	250f7851e92d68ddd9354f98138370ac7418280ed93b70141f7a739be060358a	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+scripts/verify_results.py	include	2242	94a06069207dafef29a2aa5c5396586bb46b7fa1932ab2817b9218ad559b7471	Workflow and display materials; see portability inventory and presentation/README.md	v1.4.0 public payload
+submission/Anonymous_manuscript.docx	exclude			See reproducibility_instructions.md or redistribution_notes.md	Anonymous portal duplicate
+submission/Editor_only/	exclude			See reproducibility_instructions.md or redistribution_notes.md	Private journal correspondence and editorial files
+submission/Fig1.tiff	include	1562236	b2b7f9c4554d2053c6ea2cc43fd31160c14ef2986ce5bc46f0397fe6b8dad2f2	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Fig2.tiff	include	948214	2930c42e46f0c8b91033f715a29bc596ab490d77984f6763b555a87c64c5c452	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Fig3.tiff	include	1779912	e28e2644ad62bf3eaf11f8ef10c9d19d8c560c58be2e4c3f2f45b4b2bb66eeab	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Named_manuscript.docx	exclude			Release scope	Private editorial material; outside release
+submission/Supplementary_file_1.csv	include	1228	92ec2f7ccced89991fec7330307ccd996c29a515a86988944342ffe40d122b33	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Supplementary_file_2.xlsx	include	21373	5d19f87d83c3432c328c39ae192a833dd69bea4256fa959d2e3d3340b9f4c1d1	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Supplementary_file_3.xlsx	include	185316	d31a7f32792ee2ca4bff0892e9ed6bf691cce071765d432153a1680dd63052f3	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Supplementary_file_4.xlsx	include	8035895	285c60c0cf8788e2087a5ca17e283a27e8511967414a9ef27f43ad01cab8c879	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/Supplementary_file_5.pdf	include	29477	a71076f6b330898b451f889fd6493d738cd46bbf22d29d0ca94b5dcfb11425a4	final Toxicology Research submission asset	Scientific figures and supplementary materials
+submission/graphical_abstract.tif	include	153502	cad897b2493ea3c01869805989a95defca867c2c4ac0d50cb88283dfa486e813	final Toxicology Research submission asset	Scientific figures and supplementary materials
+unresolved_blockers.md	include	1171	ce24869693b67b2f2a56d044aa8f8cd343d6d3cfba2e0344b83cf078ccb79e33	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload
+zenodo_release_plan.md	include	1477	3e5f866263391fea205602cd0cba9f287d498a83fe5d0ddf5bc61d8d65dcd766	v1.4.0 documentation, verification or editorial-input adaptation of candidate file	v1.4.0 public payload

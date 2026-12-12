@@ -1,0 +1,76 @@
+path	file_type	dimensions	bytes	sha256	category	origin
+samples.csv	csv	32 x 7	1420	6984cbb2386acaf91806c08fb26537f10059c9c9c89ae5200ba4cdc0b1271816	original input	Project sample sheet; suffix added by scripts/07b_replicates.R
+SraRunTable.csv	csv	32 x 32	17027	1563854c60123c1cb5d3dfc7a8bb3a2b19138a86387ef1aca9fe4aa1bdb10431	original input	NCBI SRA Run Selector export, PRJNA1077930
+investigations/sample_block_origin/sources/GSE256038_family.soft.gz	soft.gz	1487 lines	3778	fc1cd19d8debc0433fb4af8dd7a697522d0e62f6ecd6dca3f2252cf832612f89	original input	NCBI GEO GSE256038 family SOFT; local archived release
+data/ref/Rattus_norvegicus.GRCr8.116.gtf.gz	GRCr8.116.gtf.gz	1649776 lines	23181146	e025aa7eeefa74e896fdfdf760d01166d8e3ba9d99ba1de2f1b004925f41d338	original reference	Ensembl release 116, GRCr8; scripts/02_reference.sh
+results/salmon/SRR28006151/quant.sf	sf	94762 x 5	4735185	e447c602213380e94c4079da91996cc6f5c920a5c4976ea885f1f638d36ea50a	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006150/quant.sf	sf	94762 x 5	4736138	e963225634b1c502fc9b0f40aa05c98e6f37ac3812d4c4a71d08fffdec7bedd6	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006149/quant.sf	sf	94762 x 5	4736865	0e6360b98e36b43494a16b6dcf854c5e9a69a421539af2391e2648c258ec999e	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006148/quant.sf	sf	94762 x 5	4737897	7a8a786037191dda9a9850633a1d863c652bc987e444c38ab3c73440013776ec	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006147/quant.sf	sf	94762 x 5	4735231	8db9a5f6c2cf1f8b32c36f0c7e3b30cd5f8c4ab842c5569ce953f44f232cca28	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006146/quant.sf	sf	94762 x 5	4736968	7656b64fb8090b37d9d76301abe06bfd93f6244a1b2e80aa07dc843f71190c53	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006145/quant.sf	sf	94762 x 5	4737429	d20036522c76d0f4940f431b66e146ce69c9dc4876f733bc7c8ec7af6e398b41	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006144/quant.sf	sf	94762 x 5	4735297	2e7fcf14af67456248900b35ce3b841a41457301d25a5bfbba544e143ca124f1	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006143/quant.sf	sf	94762 x 5	4737187	09bd47d74f878dfa61d417481c3c7ada121c91ef98b2562954a9ccb27eaf853a	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006142/quant.sf	sf	94762 x 5	4736125	0acf5522d6ce0da5632db7ddd190535840867fef66c4c0a57c65be5fe548d2a4	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006141/quant.sf	sf	94762 x 5	4734943	eab443390da484785bfe3870473a29b213279a478537c0e5f93229ade17f736f	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006140/quant.sf	sf	94762 x 5	4731878	7289ed595c0a859b2531f716c66995072eba7be336ccd0d9de71e2aacb0133ff	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006139/quant.sf	sf	94762 x 5	4734783	fe7fc436248c538ce9777bb1e8c10d72f22b6a8287c28c7979abe4e305bc92ba	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006138/quant.sf	sf	94762 x 5	4734566	3c3193953bc75805fb4b6a2c767839f3ddf15ab4857c2f271ede2acf3efed565	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006137/quant.sf	sf	94762 x 5	4732583	7db4bb6482885901fecd968499a0e58bacf0b4a8b8a5a6d61d07b06340fe954c	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006136/quant.sf	sf	94762 x 5	4738025	438d561bd0c97f18d404877ef9e2dea7a411889dfc5dbbc96e8055c98e13b450	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006135/quant.sf	sf	94762 x 5	4736127	8e566ad844cd452301780a11bae4cf85ebace752121fd5d69ce96b1ab3887fcc	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006134/quant.sf	sf	94762 x 5	4737280	3432fcfd5acb15245330ce37dc8554c071f15c005e2d90c37377e0e19d8f724b	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006133/quant.sf	sf	94762 x 5	4738593	a1d60237bddb47607320eaf83e9987ed789524058ccd8210f400bc87d4089ca1	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006132/quant.sf	sf	94762 x 5	4738371	9b669fc1f58cb3652b8efee06d2f5547a6c3925263439748ae6110efca2b7c0f	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006131/quant.sf	sf	94762 x 5	4736010	3e8e09828d6128c70c3a132cce28da8aeeb1329eb31af112bc1477b27c62631e	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006130/quant.sf	sf	94762 x 5	4736988	90deea612fc8f13d22250bbfa0ea0340d2089a559b2a92bf32da3f9ed67185c5	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006129/quant.sf	sf	94762 x 5	4735542	3a383d38c878ff9babb151932059cf5caf6ad2333b0d1a0af701c0651f1999b2	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006128/quant.sf	sf	94762 x 5	4737348	f1b96f0aa0bbd6370978e748513fde7acd1dfedd1d421dcad6b593e98869ddcc	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006127/quant.sf	sf	94762 x 5	4733255	be1371db45fdb09263b6e493159fc782695cbbb9ecde1f9fe8bb7837329b1ea5	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006126/quant.sf	sf	94762 x 5	4737196	c82b47cb27a09579763f22d64eba9ae07d2a187c61f464a14f3dc2710dbe5eb7	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006125/quant.sf	sf	94762 x 5	4734654	22d9938efc8fff5cbb3dfb78f0f7bfd0edf5951435f6c298609865e5309847b5	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006124/quant.sf	sf	94762 x 5	4740143	1a8e1892ef61b24cca3138cd35e26961f669fc786f9ed0d2dcb09650e49883de	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006123/quant.sf	sf	94762 x 5	4737226	6241c1236d974c82571136089f82b2d094266db8c97ba5d6376c8833827f1e74	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006122/quant.sf	sf	94762 x 5	4736682	157f9fb2a600744002d789a38f9e7d74b1ed81b7d5af433a0aea4aa6d6f1ea90	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006121/quant.sf	sf	94762 x 5	4735199	d9cf8e79e3f9cc298a8e6d7e77f617b994b5932a0ca18668aad760589496364e	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/salmon/SRR28006120/quant.sf	sf	94762 x 5	4739570	1a07ccee5d707043a22fe4da988233e40fb6aaf8ce4ade449e3e9c5f7be312b5	earliest expression input	Project Salmon quantification; scripts/05_salmon_quant.sh
+results/tximport/txi.rds	rds	3 matrices 42687 x 32; countsFromAbundance=no	16234378	68a804c1cdb26aa791cfc95d3032f2b34e7ea012dfe9cb19edbc0fcdff1cb933	archived intermediate or benchmark	scripts/06_tximport.R
+results/deseq2/dds.rds	rds	16726 x 32, fitted B	28202175	f5852ca2ffb41df9d73598dcc9f74f3ad13b17e2c200a8444f86175ec78b830e	archived intermediate or benchmark	scripts/08_deseq2.R
+results/tximport/gene_annotation.tsv	tsv	43360 x 3	1830823	164f3cef600af59b56e6d3a60f3e8523a2610b4f5aec01ae94d166645e0478b9	archived intermediate or benchmark	scripts/06_tximport.R
+results/block_validation/biosample_map.tsv	tsv	32 x 8	3654	c1532f449d6a1dbc6e5c5efa2d71c621a1d76e0f4e66c48966047886730393c7	archived intermediate or benchmark	scripts/biosample_map.py
+results/interaction/set_members.tsv	tsv	78 x 2	2049	493a28aa731def07b371717e86bd4e12ca9b8910f7e96f0916df0ffee8e890b6	archived intermediate or benchmark	scripts/17_interaction_robustness.R
+results/interaction/targeted_sets.tsv	tsv	18 x 7	2334	45d21b25db8d6f11df74c78d4f02d225c3de72912a83001144443a29aa425bd4	archived intermediate or benchmark	scripts/17_interaction_robustness.R
+results/interaction/interaction_genes.tsv.gz	tsv.gz	16726 x 27	2754226	7e6b5668128ad9f668a766c4c5a6756c5a5740a61e1fd250a6e65925424ff237	archived intermediate or benchmark	scripts/17_interaction_robustness.R
+results/amplitude/complement_genes.tsv	tsv	18 x 8	2532	0323f505ab182b3edd5a481609137aed356a2183e6bf8cc49d06fcb21e7f70c4	archived intermediate or benchmark	scripts/22_amplitude_matched_sets.R
+results/sample_complement/match_membership.tsv	tsv	8974 x 4	574365	560ead39dfbdf2367001356dca96560683597f329a9c719b47541beb32124735	archived intermediate or benchmark	scripts/24_sample_complement.R
+results/sample_complement/library_scores.tsv	tsv	32 x 10	3072	231fe8544b0b05c76684838a2161ea55799080e5bb1185b83b87e289d7d44fd9	archived intermediate or benchmark	scripts/24_sample_complement.R
+results/sample_complement/model_estimates.tsv	tsv	9 x 7	914	15756557f71126c815efaa95a567c3888d484b6bbed2d8fce1abd509c70c4ad6	archived intermediate or benchmark	scripts/24_sample_complement.R
+results/sample_complement/block_estimates.tsv	tsv	4 x 5	362	91935da9239a9b8ac1c74ecf08c52f6fa59b465b2e06018f08dd7078aafedc60	archived intermediate or benchmark	scripts/24_sample_complement.R
+investigations/sample_block_origin/statistical_results.tsv	tsv	13 x 8	1431	d9e1e012987247068f55577789b58d6a70297f4a926723d858be08882ffe0c38	archived benchmark	investigations/sample_block_origin/scripts/structure.R
+investigations/sample_block_origin/permutation_nulls.tsv	tsv	10000 x 13	2270650	6cfa8d5efb2351977bbda2ccc93f211bda51fb1db1edbf7e472158765cd698e1	archived benchmark	investigations/sample_block_origin/scripts/structure.R
+investigations/sample_block_origin/held_out_predictions.tsv	tsv	32 x 4	686	6b52c5a2eb2a434d40bb4090698a5be6244f781104059d1f27920e216ab687ce	archived benchmark	investigations/sample_block_origin/scripts/structure.R
+investigations/sample_block_origin/residual_correlations.tsv	tsv	32 x 33	19284	b590fd1421ba52f7b4cbf24686511b9a17e3d1ec0089388116231a6f8e04ace3	archived benchmark	investigations/sample_block_origin/scripts/structure.R
+investigations/sample_block_origin/cross_series_alignments.tsv	tsv	24 x 2	664	0d51dc4ddba6c8885af7ea8a4daee2fab4caf17a7dcab53af95569e93684df64	archived benchmark	investigations/sample_block_origin/scripts/alignment.R
+investigations/sample_block_origin/model_comparison.tsv	tsv	6 x 9	632	0c5783756585682cb6666452d36050a3ef1ffb7ba921d88e730420a638435d9e	archived benchmark	investigations/sample_block_origin/scripts/models.R
+scripts/05_salmon_quant.sh	sh	83 lines	3390	952f867db8c491048991e4bec33a4691f248d157ea312a9acc8a1a05e54f6067	archived method	local project source
+scripts/06_tximport.R	R	123 lines	6435	8cf1899358f46fd4f0932ef536bddcf7947a28371d64ff16d53f4aa49d78302e	archived method	local project source
+scripts/07b_replicates.R	R	83 lines	4743	5aba34f1ba89762c33737d5fdcf2427875232512f327ff6630a71502c56cd694	archived method	local project source
+scripts/08_deseq2.R	R	147 lines	8305	8801db228002380afb6352465d053a79a6906111dbfe02db7954e4ff4dcdef84	archived method	local project source
+scripts/17_interaction_robustness.R	R	121 lines	6654	974bc11985d7846bdf89314a098d5828323f40ff1715d8fa7ddcbc9ec186512f	archived method	local project source
+scripts/22_amplitude_matched_sets.R	R	135 lines	6124	564ef8401cccf4b747c3e284549f0d6c15974140797a4553f41266f1b1267e39	archived method	local project source
+scripts/24_sample_complement.R	R	83 lines	4175	34e1d47f4f4d05629dcce45f5aad99626f25de0d40860914ec796da6ccef81e8	archived method	local project source
+scripts/biosample_map.py	py	28 lines	1487	59d37f42057c9f6da751dc68adb763ee7151d79b979773a7c104c9f58774d806	archived method	local project source
+investigations/sample_block_origin/scripts/structure.R	R	60 lines	4067	e66117803654462ce44234414485b8c5c77954e6720d8e230ec984e3e860fdb3	archived method	local project source
+investigations/sample_block_origin/scripts/alignment.R	R	10 lines	686	2f1227065f70528de385355d038f1a4f124c3d14a15da2d7a1190ec2df77c6fe	archived method	local project source
+investigations/sample_block_origin/scripts/models.R	R	23 lines	1318	8cfef1a7c19d47e27b2ececd62839e2d65bac92fff4791c00f35455da35633e0	archived method	local project source
+investigations/sample_block_origin/scripts/complement.R	R	11 lines	677	952e5d7bae0ce61d7e54dcba1351df68b9811b190e00274236ac15e8eb1148d9	archived method	local project source
+$AUDIT_CACHE/normalized.rds	rds	16726 x 32	4078948	b9f4378f0636b3f7238c350bbba861eca7437f7c1860951b332ed31b5cca6cf4	reconstructed; temporary	audit scripts/fit.R / counts(normalized=TRUE)
+$AUDIT_CACHE/vst.rds	rds	16726 x 32	4030799	9ee77a66cae06079f2923956af7664410964b54809ae7740892854f77403875b	reconstructed; temporary	audit scripts/fit.R / vst(blind=TRUE)
+$AUDIT_CACHE/residual.rds	rds	16726 x 32	3993582	9ecf7c8360ebfc09c79ee6720f7677df1cd6bee1e956c8bd57c3f3dcdff07dd4	reconstructed; temporary	audit scripts/structure.R / rowwise group centering
+$AUDIT_CACHE/tx2gene.tsv	tsv	95472 x 2	3627944	1c8cb09b49bc63cd078a5b721587174eb5f251bd4098983f3973fb8965fd25fd	reconstructed; temporary	audit scripts/gtf_map.py
+investigations/sample_block_final_audit/sample_order.tsv	tsv	32 x 10	3242	67c0833a1121415aed6a05f6631d1ec4a1ecf11ce1a68f30e610a7d3e1a86b07	reconstructed; retained	audit scripts/fit.R
+investigations/sample_block_final_audit/gene_models.tsv.gz	tsv.gz	50178 x 11	3832142	97b6d75de06c0c310abd365af698a05ba00f07f5a50f582939372f67d160b64d	reconstructed; retained	audit scripts/fit.R
+investigations/sample_block_final_audit/model_comparison.tsv	tsv	3 x 25	1708	4577bf169f065dd8e8ea29cd10bb2969ab643bad21e96b543a51c77be2f30b0c	reconstructed; retained	audit scripts/fit.R
+investigations/sample_block_final_audit/matching_weights_by_model.tsv	tsv	7194 x 4	451455	3353b021b50f338d3cc01a92fc21596afb4630c4101107bfe2eee492c97466f5	reconstructed; retained	audit scripts/scores.R
+investigations/sample_block_final_audit/library_scores_by_model.tsv	tsv	192 x 12	19783	0e7c1ed7891b449afceafe7666cbe62119dc0df3798c71e732e895ec60c00549	reconstructed; retained	audit scripts/scores.R

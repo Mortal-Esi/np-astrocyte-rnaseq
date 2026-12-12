@@ -1,0 +1,7 @@
+run	artifact_or_column	archived_SHA256	replay_SHA256	max_absolute_difference	different_rows	details
+SRR28006120	quant.sf	1a07ccee5d707043a22fe4da988233e40fb6aaf8ce4ade449e3e9c5f7be312b5	1a07ccee5d707043a22fe4da988233e40fb6aaf8ce4ade449e3e9c5f7be312b5			94,762 rows, all transcript identifiers match in order
+all references	index/info.json	17c16a096f0685c11096b823a1dae7725b2d2544ce566662ce42c876e9797f8b	17c16a096f0685c11096b823a1dae7725b2d2544ce566662ce42c876e9797f8b			fresh GRCr8 release-116 rebuild
+SRR28006120	Length			0.0	0	column-wise comparison
+SRR28006120	EffectiveLength			0.0	0	column-wise comparison
+SRR28006120	TPM			0.0	0	column-wise comparison
+SRR28006120	NumReads			0.0	0	column-wise comparison

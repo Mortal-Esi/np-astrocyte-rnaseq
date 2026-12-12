@@ -1,0 +1,13 @@
+set	genes	n
+Liddelow_A1	Psmb8,Amigo2,Serping1,Ggta1,Fkbp5,Gbp2,Fbln5	7
+Liddelow_A2	Emp1,Sphk1,Ptx3,Cd14,Clcf1,Tgm1,S100a10,Cd109,B3gnt5	9
+Liddelow_PAN_reactive	Gfap,Cd44,Timp1,Cp,Aspg,Lcn2,S1pr3,Vim,Cxcl10,Hspb1,Osmr	11
+Panglao_astrocytes	Gja1,Fabp7,S100b,Slc16a2,Gfap,Srr,Slc4a4,Il23a,Wnt3,Slc1a2,Slc6a11,Gpr37l1,Hspa2,Slc1a6,Ets1,Snph,Cldn10,Slc7a10,Acsbg1,Aldoc,Entpd2,S1pr1,Lcn2,Synm,Tead1,Aqp4,Slc1a3,Slc25a28,Fgfr3,Cmtm5,Rlbp1,Hmg20a,Slc25a46,Itih3,Vim,Agt,Apoe,Syne1,Lcat,Htra1,Hspb6,Luzp2,Fzd2,Slc39a12,Pla2g7,Slit1,Acsl6,Tril,Plxnb1,Gsta4,Nkain4,Aldh1l1,Ntsr2,Bysl,Nfatc3,Dio2,Socs3,Sox9	58
+Panglao_ependymal	S100b,Gfap,Pcp4l1,Pvalb,Hspa2,Tmem107,Plxnb2,Crocc,Efnb3,Dynlrb2,Tmem212,Rabl2,Tekt1,Aqp4,Myo16,Pltp,Angptl2,Enkur,Tekt4,Celsr2,Zmynd10,Cfap54,Rarres2,Sspo,Cetn4,Lrrc23,Iqcg,Cfap44,Cfap126,Usp18,Riiad1,Chek2,Catip,Calml4,Rfx2,Foxj1,Ak7,Myb,Cfap65,Six3,Rsph1,Spef2,Dnah12,Krt15	44
+cycle	Cdk1,Mcm2,Pcna,Mki67,Top2a	5
+progenitor	Pax6,Nes,Sox2	3
+stress	Atf3,Ddit3,Hmox1	3
+Xist		0
+Y	Ddx3y,Eif2s3y,Kdm5d,Uty	4
+ribosomal	Rps18,Rps10,Rpl10a,Rpl21,Rpl24,Rps4x,Rpl23,Rps29,Rpl26,Rps27a,Rpl19,Rpl15,Rps7,Rps20,Rpl4,Rps24,Rpl32,Rpl29,Rps3a,Rpl31,Rps2,Rpl35,Rpl13,Rpl12,Rpl34,Rps12,Rps23,Rpl3,Rps27,Rpl28,Rps3,Rps15a,Rpl17,Rps14,Rpl18a,Rpl14,Rps17,Rps5,Rps16,Rps11,Rpl13a,Rpl27,Rpl18,Rpl23a,Rpl5,Rps15,Rpl6,Rpl11,Rpl9,Rps25,Rpl38,Rpl7a,Rpl35a,Rpl8,Rpl30,Rps19,Rps28,Rps6,Rps27l,Rps8,Rpl10,Rps9,Rps21,Rpl37a,Rpl38,Rps13,Rpl22,Rpl7a,Rpl36a,Rpl36,Rps26,Rpl7,Rpl13a,Rpl30,Rpl27a	75
+mitochondrial	Mt-nd6,Mt-nd4,Mt-nd5,Mt-co2,Mt-nd1,Mt-co3,Mt-nd2,Mt-nd4l,Mt-cyb,Mt-atp6,Mt-atp8,Mt-nd3,Mt-co1	13

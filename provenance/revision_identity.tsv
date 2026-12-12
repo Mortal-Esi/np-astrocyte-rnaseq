@@ -1,0 +1,9 @@
+object	identifier_type	identifier	interpretation
+GitHub public main / local tracked tree	Git commit	c3d8be450d541da9f7d377c76b1db4d8248d4108	Baseline for the primary analysis. Does not include the two new investigations and external comparison as an integrated journal submission.
+Zenodo v1.3.1 source according to archived project record	Git commit	28726162e33460a31e7390d9496f8c2715467a80	Earlier release; no matching GitHub v1.3.1 tag observed.
+Earlier tracked manuscript/Manuscript.docx	SHA-256	5ee25aa83677bb961d3dfe2aa3ca5cee4762ecf525c539305d2354bd64a0c027	Older Word document at the baseline.
+Named manuscript at v1.4.0-rc.1 (private)	SHA-256	86b8a4595a8402f26330dff2867b37d56cc0c723dfe729103d39aeba60025491	Historical reference digest.
+Prepared submission packet at v1.4.0-rc.1 (private)	SHA-256	3d161f42503552dbc8d23c9f597e7098cca49a24865e0b7de27aea35b311371d	Local editorial packet, excluded from public bundle. This hash identifies the prepared submission, not a portal receipt.
+Named_manuscript.docx at v1.4.0 (private)	SHA-256	0adf5034793728c159d55c3a321c4e44ded0f7644814781cbcc55a349bedf6c7	Locally prepared editorial artifact excluded from the public payload.
+Anonymous_manuscript.docx at v1.4.0 (private)	SHA-256	2b1272b3b2ee66dc7859a340ad4785c4359dca36ae13f170d273af69a5ac6f2e	Locally prepared editorial artifact excluded from the public payload.
+Toxicology_Research_final.zip at v1.4.0 (private)	SHA-256	358cb06aca42b6db978156410bbf762142e158ad99ef981b9582700cd284702f	Locally prepared editorial artifact excluded from the public payload.

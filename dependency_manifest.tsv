@@ -1,0 +1,159 @@
+category	dependency	version_or_release	purpose	version_evidence	scope_or_limit
+runtime	R	4.6.1	All R analyses	results/logs/R_sessionInfo.txt	Historical and verified on aarch64 macOS. BLAS/LAPACK and OS in session records.
+release	Bioconductor	3.23	R package release	R package versions in archived sessionInfo files; installed BiocManager::version()	Pin versions listed below, including rat annotation.
+R package	abind	1.4-8	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	aisdk	1.4.12	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	AnnotationDbi	1.74.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ape	5.8-1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	apeglm	1.34.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	aplot	0.3.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	bbmle	1.0.26	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	bdsmatrix	1.3-7	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	Biobase	2.72.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	BiocGenerics	0.58.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	BiocParallel	1.46.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	Biostrings	2.80.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	bit	4.6.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	bit64	4.8.6	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	blob	1.3.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	cachem	1.1.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	callr	3.8.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	cli	3.6.6	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	cluster	2.1.8.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	clusterProfiler	4.20.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	coda	0.19-4.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	codetools	0.2-20	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	compiler	4.6.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	cowplot	1.2.0	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	crayon	1.5.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	data.table	1.18.6.1	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	DBI	1.3.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	DelayedArray	0.38.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	DESeq2	1.52.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	digest	0.6.39	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	DOSE	4.6.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	dplyr	1.2.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	edgeR	4.10.7	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	emdbook	1.3.14	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	enrichit	0.2.7	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	enrichplot	1.32.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	farver	2.1.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	fastmap	1.2.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	fastmatch	1.1-8	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	fgsea	1.38.0	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	fontBitstreamVera	0.1.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	fontLiberation	0.1.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	fontquiver	0.2.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	fs	2.1.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	gdtools	0.5.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	generics	0.1.4	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	GenomicRanges	1.64.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggforce	0.5.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggfun	0.2.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggiraph	0.9.6	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggnewscale	0.5.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggplot2	4.0.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggplotify	0.1.4	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggrepel	0.9.8	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggtangle	0.1.4	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	ggtree	4.2.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	glue	1.8.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	GO.db	3.23.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	GOSemSim	2.38.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	grid	4.6.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	gridGraphics	0.5-1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	gson	0.2.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	gtable	0.3.6	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	htmltools	0.5.9	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	htmlwidgets	1.6.4	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	httr	1.4.9	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	httr2	1.3.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	igraph	2.3.4	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	IRanges	2.46.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	jsonlite	2.0.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	KEGGREST	1.52.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	labeling	0.4.3	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	lattice	0.22-9	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	lazyeval	0.2.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	lifecycle	1.0.5	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	limma	3.68.5	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	locfit	1.5-9.12	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	magrittr	2.0.5	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	MASS	7.3-65	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	Matrix	1.7-5	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	MatrixGenerics	1.24.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	matrixStats	1.5.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	memoise	2.0.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	mvtnorm	1.4-2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	nlme	3.1-169	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	numDeriv	2016.8-1.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	org.Rn.eg.db	3.23.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	otel	0.2.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	parallel	4.6.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	patchwork	1.3.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	pillar	1.11.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	pkgconfig	2.0.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	plyr	1.8.9	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	png	0.1-9	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	polyclip	1.10-7	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	processx	3.9.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	purrr	1.2.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	qvalue	2.44.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	R6	2.6.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	rappdirs	0.3.4	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	RColorBrewer	1.1-3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	Rcpp	1.1.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	reshape2	1.4.5	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	rlang	1.3.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	RSQLite	3.53.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	S4Arrays	1.12.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	S4Vectors	0.50.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	S7	0.2.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	scales	1.4.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	scatterpie	0.2.6	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	Seqinfo	1.2.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	SparseArray	1.12.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	splines	4.6.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	statmod	1.5.2	R dependency (direct or transitive)	investigations/external_complement_assessment/sessionInfo.txt	Recorded in session at runtime
+R package	stringi	1.8.9	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	stringr	1.6.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	SummarizedExperiment	1.42.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	systemfonts	1.3.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tibble	3.3.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tidydr	0.0.7	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tidyr	1.3.2	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tidyselect	1.2.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tidytree	0.4.8	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tools	4.6.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	treeio	1.36.1	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tweenr	2.0.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	tximport	1.40.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	vctrs	0.7.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	withr	3.0.3	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	XVector	0.52.0	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	yaml	2.3.12	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+R package	yulab.utils	0.2.5	R dependency (direct or transitive)	results/logs/R_sessionInfo.txt	Recorded in session at runtime
+annotation	Rat cDNA + ncRNA + GTF	GRCr8, Ensembl 116	Salmon + gene annotation	provenance/public_inputs.tsv	Release-specific URLs and SHA-256 per file. No genomic decoys.
+annotation	Rat GO sources	GO 2026-01-23; Entrez GO 2026-Mar18	Complement membership mapping	org.Rn.eg.db 3.23.0 AnnotationDbi metadata	Identifiers frozen in results/amplitude/complement_genes.tsv
+annotation	GSE243612 submitter reference	mRatBN7.2, RefSeq coding genes	Deposited external integer counts	investigations/external_complement_assessment/assessment_report.md	RefSeq release and exact read-assignment build not specified; analysis starts with deposited counts.
+annotation	KEGG rat pathway service	Live at time of original analyses	Baseline steps 13 and 14	results/reproducibility/pathway_comparison.tsv	No immutable historical service snapshot; nine KEGG tables changed on dated comparison.
+Conda	aria2	1.37.0	Historical downloader	results/logs/conda_environment.yml	Historical environment; downloads now use curl
+Conda	fastp	1.4.0	Read QC, report only	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Conda	fastqc	0.13.0	Per-mate QC	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Conda	libzlib	1.3.2	Compression dependencies	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Conda	multiqc	1.35	Aggregate QC	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Conda	openjdk	25.0.2	FastQC runtime	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Conda	python	3.14.9	Raw-processing Conda runtime	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Conda	salmon	2.8.0	Index and transcript estimates	results/logs/conda_environment.yml	Full historical toolchain pins in env/environment.yml and results/logs/conda_environment.yml
+Runtime/tool	Python	3.9.6	Metadata and checksum helpers	investigations/sample_block_origin/reproducibility_log.md	Python stdlib; current replay also used 3.9.6
+Runtime/tool	C compiler	Apple clang 21.0.0	FASTQ interior-window scanner	scripts/windows.c under investigations/sample_block_origin	Current replay; cc -O3 and system zlib (-lz). Historical compiler version was not captured.
+Runtime/tool	curl	8.7.1	HTTPS retrieval	scripts/fetch_inputs.py & scripts/download_reads.py	Version observed during this audit; not a scientific parameter.
+Runtime/tool	Python	3.12.14	Presentation/verification	presentation/requirements.txt	Current audit environment; these exporters require Python 3.10+.
+Runtime/tool	Arial and Arial Bold	original version unrecorded	Graphical abstract exact-render option	presentation/README.md	Supply locally licensed TrueType files by CLI; exact archive also included.
+Runtime/tool	bash and POSIX userland	bash 3.2+	Shell dispatch and tool execution	scripts/run_all.sh	Uses awk, sed, mktemp, etc.; no macOS-only utility required by the analytical dispatcher.
+Presentation Python	Pillow	13.0.0	Figures, supplements and submission verification	presentation/requirements.txt	Versions verified for presentation reconstruction.
+Presentation Python	XlsxWriter	3.2.9	Figures, supplements and submission verification	presentation/requirements.txt	Versions verified for presentation reconstruction.
+Presentation Python	pypdf	6.21.4	Figures, supplements and submission verification	presentation/requirements.txt	Versions verified for presentation reconstruction.
+Presentation Python	reportlab	4.4.9	Figures, supplements and submission verification	presentation/requirements.txt	Versions verified for presentation reconstruction.
+Presentation Python	openpyxl	3.1.5	Figures, supplements and submission verification	presentation/requirements.txt	Versions verified for presentation reconstruction.
+Presentation Python	python-docx	1.2.0	Figures, supplements and submission verification	presentation/requirements.txt	Versions verified for presentation reconstruction.

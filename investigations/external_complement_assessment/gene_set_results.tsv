@@ -1,0 +1,5 @@
+method	estimate	direction	lower	upper	p	detail
+Welch score	0.271892630765789	Up	-0.230637089813617	0.774422351345195	0.176896738338046	Welch df 2.7878
+Exact allocations, conditional	0.271892630765789	Up	NA	NA	0.2	20 allocations
+Preranked GSEA, NES	1.35467483190451	Up	NA	NA	0.113839285714286	Cr1l,Cd59,C3,C1r,Cfb,Clu,Serping1,C1s
+CAMERA, direction	NA	Up	NA	NA	0.478251196903743	estimated correlation 0.34326

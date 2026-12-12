@@ -1,0 +1,21 @@
+run_accession	sample_title	scientific_name	fastq_bytes
+ERR15129409	Mouse_1 Control	Mus musculus	509065162;520134398
+ERR15129408	Mouse_1 Control	Mus musculus	509264110;520346293
+ERR15129410	Mouse_2 Control	Mus musculus	477097488;490704239
+ERR15129416	Mouse_5 Control	Mus musculus	538443098;556132628
+ERR15129420	Mouse_2 Treatment	Mus musculus	390165375;410643202
+ERR15129424	Mouse_4 Treatment	Mus musculus	492134326;515211311
+ERR15129414	Mouse_4 Control	Mus musculus	457629791;469677516
+ERR15129419	Mouse_1 Treatment	Mus musculus	465942347;480034219
+ERR15129426	Mouse_5 Treatment	Mus musculus	508691489;531650716
+ERR15129412	Mouse_3 Control	Mus musculus	610297017;622209908
+ERR15129413	Mouse_3 Control	Mus musculus	606545225;618420085
+ERR15129415	Mouse_4 Control	Mus musculus	457177614;469371655
+ERR15129422	Mouse_3 Treatment	Mus musculus	594676315;606414577
+ERR15129425	Mouse_4 Treatment	Mus musculus	489110022;512614644
+ERR15129427	Mouse_5 Treatment	Mus musculus	507573402;530886196
+ERR15129411	Mouse_2 Control	Mus musculus	476104370;489955430
+ERR15129417	Mouse_5 Control	Mus musculus	538201755;556394810
+ERR15129418	Mouse_1 Treatment	Mus musculus	467673770;481417605
+ERR15129421	Mouse_2 Treatment	Mus musculus	391327826;412458507
+ERR15129423	Mouse_3 Treatment	Mus musculus	592357891;604029586
